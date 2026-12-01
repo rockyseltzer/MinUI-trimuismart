@@ -1,0 +1,51 @@
+#!/bin/sh
+# Make the card safe for the POWER switch, which cuts the power at once: stop
+# whatever still has a file on the card open for writing, write everything
+# out, and remount the card read-only. Power-off (MinUI.pak's launch.sh) and
+# restarts (busybox init's shutdown step) run this.
+#
+# Just before the remount it leaves a mark, .userdata/trimuismart/clean-shutdown:
+# the next boot finds it and skips checking the card. A card left without the
+# mark (the switch went off mid-game, or a crash) is checked and repaired by
+# the initrd (fsck.fat) before it's used again.
+
+SD=/mnt/SDCARD
+MARK=$SD/.userdata/trimuismart/clean-shutdown
+
+grep -q " $SD vfat rw" /proc/mounts || exit 0
+
+writers() {
+	for d in /proc/[0-9]*; do
+		p=${d#/proc/}
+		case "$p" in 1 | "$$" | "$PPID") continue ;; esac
+		for f in "$d"/fd/*; do
+			t=$(readlink "$f" 2>/dev/null) || continue
+			case "$t" in "$SD"/*) ;; *) continue ;; esac
+			fl=$(sed -n 's/^flags:[[:space:]]*//p' "$d/fdinfo/${f##*/}" 2>/dev/null)
+			[ -n "$fl" ] && [ $((0$fl & 3)) -ne 0 ] && echo "$p" && break
+		done
+	done
+}
+
+P=$(writers)
+if [ -n "$P" ]; then
+	# shellcheck disable=SC2086
+	kill $P 2>/dev/null
+	sleep 1
+	P=$(writers)
+	if [ -n "$P" ]; then
+		# shellcheck disable=SC2086
+		kill -9 $P 2>/dev/null
+		sleep 0.2
+	fi
+fi
+
+sync
+mkdir -p "${MARK%/*}"
+touch "$MARK"
+sync
+mount -o remount,ro $SD && exit 0
+
+rm -f "$MARK"
+sync
+exit 1

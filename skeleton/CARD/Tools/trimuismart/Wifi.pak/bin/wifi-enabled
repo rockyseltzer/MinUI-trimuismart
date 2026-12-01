@@ -1,0 +1,31 @@
+#!/bin/sh
+# Wi-Fi: exits 0 when Wi-Fi is on and associated, 1 otherwise.
+
+set -x
+BIN_DIR="$(dirname "$0")"
+PAK_DIR="$(dirname "$BIN_DIR")"
+PAK_NAME="$(basename "$PAK_DIR")"
+PAK_NAME="${PAK_NAME%.*}"
+
+export PATH="$PAK_DIR/bin/arm:$PAK_DIR/bin/$PLATFORM:$PAK_DIR/bin:$PATH"
+
+main() {
+    if command -v rfkill >/dev/null 2>&1; then
+        wifi_status="$(rfkill list wifi 2>/dev/null || true)"
+        if echo "$wifi_status" | grep -q "blocked: yes"; then
+            return 1
+        fi
+    fi
+
+    if ! pgrep wpa_supplicant; then
+        return 1
+    fi
+
+    if [ "$(cat /sys/class/net/wlan0/flags 2>/dev/null)" != "0x1003" ]; then
+        return 1
+    fi
+
+    return 0
+}
+
+main "$@"

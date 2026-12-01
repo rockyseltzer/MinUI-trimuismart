@@ -1,0 +1,5 @@
+Wifi.pak	Wi-Fi
+Input.pak	Button Test
+Clock.pak	Set Clock
+Update.pak	Update MinUI
+Files.pak	File Browser

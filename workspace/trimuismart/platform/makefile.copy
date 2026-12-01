@@ -1,0 +1,6 @@
+# makefile.copy (trimuismart): copies the platform's extra programs into the
+# build (DinguxCommander into Files.pak).
+
+$(PLATFORM):
+	cp ./workspace/$@/other/DinguxCommander/output/DinguxCommander ./build/CARD/Tools/$@/Files.pak/
+	cp -r ./workspace/$@/other/DinguxCommander/res ./build/CARD/Tools/$@/Files.pak/

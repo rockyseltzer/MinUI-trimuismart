@@ -1,0 +1,39 @@
+#!/bin/sh
+# Wi-Fi: stops wpa_supplicant and udhcpc and turns the radio off.
+
+set -x
+BIN_DIR="$(dirname "$0")"
+PAK_DIR="$(dirname "$BIN_DIR")"
+PAK_NAME="$(basename "$PAK_DIR")"
+PAK_NAME="${PAK_NAME%.*}"
+
+export PATH="$PAK_DIR/bin/arm:$PAK_DIR/bin/$PLATFORM:$PAK_DIR/bin:$PATH"
+
+main() {
+    echo "Preparing to disable wifi..."
+    if pgrep wpa_supplicant; then
+        echo "Stopping wpa_supplicant..."
+        /etc/init.d/wpa_supplicant stop || true
+        killall -9 wpa_supplicant 2>/dev/null || true
+    fi
+    killall -15 udhcpc 2>/dev/null || true
+
+    status="$(cat /sys/class/net/wlan0/flags)"
+    if [ "$status" = "0x1003" ]; then
+        echo "Marking wlan0 interface down..."
+        ifconfig wlan0 down || true
+    fi
+
+    if command -v rfkill >/dev/null 2>&1; then
+        if [ ! -f /sys/class/rfkill/rfkill0/state ]; then
+            echo "Blocking wireless..."
+            rfkill block wifi 2>/dev/null || true
+        fi
+    fi
+
+    cp "$PAK_DIR/res/wpa_supplicant.conf.tmpl" "$PAK_DIR/res/wpa_supplicant.conf"
+
+    return 0
+}
+
+main "$@"

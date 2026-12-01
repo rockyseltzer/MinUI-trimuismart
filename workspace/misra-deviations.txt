@@ -1,0 +1,423 @@
+# MISRA C 2025 / CERT C deviation record for MinUI-trimuismart.
+#
+# A cppcheck suppressions list (workspace/lint.sh passes it to cppcheck).
+# Each entry is a rule this program can't meet, with the reason and how the
+# risk is handled instead, or one checked finding at one line. Everything not
+# listed here is fixed in the code, which carries no suppression comments.
+# Scope: "id" for the whole project, "id:*/file.c" for one file,
+# "id:*/path/file.c:line" for one line.
+#
+# --- Platform: SDL 1.2, libretro and the Linux userland ---------------------
+
+# Dynamic memory (Dir 4.12, 21.3): ROMs, cores' save data, SDL surfaces and
+# directory listings are sized at run time. Every allocation goes through
+# safeMalloc/safeCalloc/safeRealloc/safeStrdup (utils.c), which stop the
+# program on failure instead of carrying on with NULL.
+premium-misra-c-2025-dir-4.12
+premium-misra-c-2025-21.3
+
+# void * to object pointer (11.5): the allocator, SDL (surface->pixels) and
+# the libretro API (environment callbacks, audio/video data) all hand data
+# over as void *.
+premium-misra-c-2025-11.5
+
+# <stdio.h> (21.6): configs, saves, play time and logs are files on the SD
+# card. Writes that matter go through writeFileAtomic/startFileAtomic and
+# check every step.
+premium-misra-c-2025-21.6
+
+# <signal.h> (21.5): force quit (keymon) asks minarch to quit with SIGTERM,
+# so the game saves; the handler only sets volatile sig_atomic_t flags.
+premium-misra-c-2025-21.5
+
+# <time.h> (21.10): the Clock tool, play time and file timestamps need the
+# time; localtime_r is used, never the shared-buffer localtime.
+premium-misra-c-2025-21.10
+
+# Variadic logging (17.1, 20.10, CERT PRE05): LOG_info/LOG_warn/LOG_error
+# wrap vsnprintf with a fixed-size buffer; ##__VA_ARGS__ lets them take a
+# bare format. Callers pass literal formats (checked by gcc -Wformat).
+premium-misra-c-2025-17.1
+premium-misra-c-2025-20.10:*/api.h
+premium-cert-pre05-c:*/api.h
+
+# Fatal setup failures (21.8): exit() where the program can't run at all
+# (display or memory setup failed, out of memory in safeMalloc).
+premium-misra-c-2025-21.8
+
+# Deliberately discarded error information (Dir 4.7): a result discarded on
+# purpose is cast to (void) - snprintf/vsnprintf where cutting the text to
+# fit is the intended outcome, fclose of a file that was only read,
+# fprintf(stderr) and fflush(stdout) for logging, remove() of a temp file
+# that may not exist. Premium still reports Dir 4.7 on those casts. A result
+# dropped without the cast is still caught by Rule 17.7 and CERT ERR33-C,
+# which stay enforced.
+premium-misra-c-2025-dir-4.7
+
+# --- The scaler and the display hardware ------------------------------------
+
+# NEON scalers (Dir 1.2, Dir 4.3, 8.14, 11.3, CERT EXP39/EXP43): hand-written
+# ARM assembly in dedicated scale*_n16 functions (that is the encapsulation
+# Dir 4.3 asks for), restrict-qualified pixel buffers, and RGB565 pixels read
+# as uint16_t from byte buffers. Speed on the 1.2 GHz Cortex-A7 depends on it.
+premium-misra-c-2025-dir-1.2:*/scaler.c
+premium-misra-c-2025-dir-4.3:*/scaler.c
+premium-misra-c-2025-8.14:*/scaler.c
+premium-misra-c-2025-8.14:*/scaler.h
+premium-misra-c-2025-8.14:*/platform.c
+premium-misra-c-2025-11.3:*/scaler.c
+premium-cert-exp39-c:*/scaler.c
+premium-cert-exp43-c:*/scaler.c
+
+# Memory-mapped registers and physical addresses (11.3, 11.6, CERT INT36,
+# EXP36): the battery ADC registers and ION buffers' physical addresses for
+# the display engine are integers by nature.
+premium-misra-c-2025-11.3:*/platform.c
+premium-misra-c-2025-11.6:*/platform.c
+premium-cert-int36-c:*/platform.c
+premium-cert-exp36-c:*/platform.c
+
+# Audio buffers (11.3, CERT EXP36/EXP39): SDL hands the audio callback a byte
+# stream that holds int16_t stereo frames; libretro hands minarch frames the
+# same way.
+premium-misra-c-2025-11.3:*/api.c
+premium-cert-exp36-c:*/api.c
+premium-cert-exp39-c:*/minarch.c
+
+# Vendor kernel headers (all rules): sunxi_display2.h, ion.h
+# and ion_sunxi.h are copies of the TRIMUI kernel's ABI headers; their unions,
+# include guards and names must match the kernel exactly.
+# Every rule is deviated for these three files: their types (int, unsigned,
+# unions), names and layout are the kernel's.
+*:*/sunxi_display2.h
+*:*/ion.h
+*:*/ion_sunxi.h
+
+# _GNU_SOURCE (20.15, CERT DCL37): glibc only declares strcasestr and other
+# GNU functions when it is defined before the first include.
+premium-misra-c-2025-20.15:*/utils.c
+premium-cert-dcl37-c:*/utils.c
+
+# --- Analysis limits ----------------------------------------------------------
+
+# Implicit declarations (17.3) and premium-misra-config: cppcheck can't parse
+# the toolchain's libc headers, so it can't see their declarations. The build
+# enforces 17.3 itself: every program compiles with -Wall -Werror, and -Wall
+# includes -Wimplicit-function-declaration.
+premium-misra-c-2025-17.3
+premium-misra-config
+
+# Several programs in one analysis (8.6, 5.9): minui, minarch, keymon and the
+# tools each have their own main() and static helpers; they are separate
+# executables, not one program.
+premium-misra-c-2025-8.6
+premium-misra-c-2025-5.9
+
+# Not a finding.
+premium-licenseExpiresSoon
+
+# --- Single findings, by file and line ---------------------------------------
+#
+# Checked false positives and accepted findings at one line each (the code
+# carries no comments besides its file header). Line numbers move when the
+# code changes: lint then reports the finding at its new line, and the entry
+# here is updated with it.
+
+# workspace/all/battery/battery.c
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/battery/battery.c:90
+# base (count % MAXP, or 0) and s (below total, at most MAXP) are both below MAXP
+premium-cert-int32-c:*/workspace/all/battery/battery.c:133
+
+# workspace/all/clock/clock.c
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/clock/clock.c:338
+premium-misra-c-2025-16.4:*/workspace/all/clock/clock.c:368
+
+# workspace/all/common/api.c
+# fmt is the caller's printf format (a literal at every call site, checked by the compiler through LOG_note's format attribute), not user input
+premium-cert-fio30-c:*/workspace/all/common/api.c:47
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/common/api.c:65
+# external: clock.c reads it too
+premium-misra-c-2025-8.9:*/workspace/all/common/api.c:71
+# external: minput.c reads it too
+premium-misra-c-2025-8.9:*/workspace/all/common/api.c:72
+# exit, not a return: 15.5 limits return statements
+premium-misra-c-2025-15.5:*/workspace/all/common/api.c:163
+premium-misra-c-2025-15.5:*/workspace/all/common/api.c:174
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/common/api.c:307
+# x, y, w, h are an SDL_Rect's (16-bit) and d, r an asset's size: sums of a few fit int32_t
+premium-cert-int32-c:*/workspace/all/common/api.c:430
+# box_h is a row's or button's height, cap_h and cap_top rows of a rendered "H": all small pixel counts
+premium-cert-int32-c:*/workspace/all/common/api.c:599
+# tested for NULL by the loop condition
+premium-cert-err33-c:*/workspace/all/common/api.c:674
+# ox is dst_w (kept to 0-GFX_COORD_MAX above) less the pill's constant width
+premium-cert-int32-c:*/workspace/all/common/api.c:757
+# x, y and box->w are an SDL_Rect's (16-bit), text->w a line's width, i * leading under MAX_TEXT_LINES line heights
+premium-cert-int32-c:*/workspace/all/common/api.c:1006
+# t is 0-32767 (below SND_FRAC_ONE), so a + step lies between a and b, both int16_t
+premium-cert-int31-c:*/workspace/all/common/api.c:1135
+# used is a size_t (32 bits here): times 100 is below 2^39, no wrap in 64 bits
+premium-cert-int30-c:*/workspace/all/common/api.c:1181
+# used < count, so percent is 0-99
+premium-cert-int31-c:*/workspace/all/common/api.c:1182
+# snd_pos < SND_POS_ONE (the loop condition), so frac < 32768
+premium-cert-int31-c:*/workspace/all/common/api.c:1220
+# a weak default (api.h): a platform.c may define its own, so it stays external
+premium-misra-c-2025-8.7:*/workspace/all/common/api.c:1500
+# SDL_GetTicks times: the unsigned difference is meant to wrap
+premium-cert-int30-c:*/workspace/all/common/api.c:1563
+# a thread start routine returns void * (pthread_create), and 17.10 allows _Noreturn on void functions only
+premium-misra-c-2025-17.11:*/workspace/all/common/api.c:1572
+# SDL_GetTicks times: the unsigned differences are meant to wrap
+premium-cert-int30-c:*/workspace/all/common/api.c:1680
+# a call, not a return (PWR_powerOff ends the program when it may power off)
+premium-misra-c-2025-15.5:*/workspace/all/common/api.c:1704
+# a call, not a return (PLAT_powerOff ends the program)
+premium-misra-c-2025-15.5:*/workspace/all/common/api.c:1816
+# a call, not a return (PWR_powerOff ends the program when it may power off)
+premium-misra-c-2025-15.5:*/workspace/all/common/api.c:1878
+
+# workspace/all/common/api.h
+# returns once the pending events are read: cppcheck takes the SDL_PollEvent loop for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/common/api.h:261
+
+# workspace/all/common/defines.h
+# kept as a macro for minui-list/minui-presenter (above); operands have no side effects
+premium-cert-pre12-c:*/workspace/all/common/defines.h:76
+premium-cert-pre12-c:*/workspace/all/common/defines.h:77
+
+# workspace/all/common/scaler.c
+# the asm statement reads all three and writes through dst: cppcheck doesn't read asm
+constParameterPointer:*/workspace/all/common/scaler.c:374
+premium-misra-c-2025-2.7:*/workspace/all/common/scaler.c:374
+# sw <= SCALER_SRC_W_MAX (tested above): swl * 2 is below 2^18
+premium-cert-int30-c:*/workspace/all/common/scaler.c:486
+# inputs of the asm statement below, which cppcheck doesn't read
+premium-unreadVariable:*/workspace/all/common/scaler.c:494
+premium-unreadVariable:*/workspace/all/common/scaler.c:495
+premium-unreadVariable:*/workspace/all/common/scaler.c:496
+premium-unreadVariable:*/workspace/all/common/scaler.c:497
+# sw <= SCALER_SRC_W_MAX (tested above): swl * 3 is below 2^18
+premium-cert-int30-c:*/workspace/all/common/scaler.c:622
+# inputs of the asm statement below, which cppcheck doesn't read
+premium-unreadVariable:*/workspace/all/common/scaler.c:630
+premium-unreadVariable:*/workspace/all/common/scaler.c:631
+premium-unreadVariable:*/workspace/all/common/scaler.c:632
+premium-unreadVariable:*/workspace/all/common/scaler.c:633
+# sw <= SCALER_SRC_W_MAX (tested above): swl * 4 is below 2^18
+premium-cert-int30-c:*/workspace/all/common/scaler.c:713
+# inputs of the asm statement below, which cppcheck doesn't read
+premium-unreadVariable:*/workspace/all/common/scaler.c:721
+premium-unreadVariable:*/workspace/all/common/scaler.c:722
+premium-unreadVariable:*/workspace/all/common/scaler.c:723
+premium-unreadVariable:*/workspace/all/common/scaler.c:724
+# the asm statement reads all three and writes through dst: cppcheck doesn't read asm
+constParameterPointer:*/workspace/all/common/scaler.c:777
+premium-misra-c-2025-2.7:*/workspace/all/common/scaler.c:777
+constParameterPointer:*/workspace/all/common/scaler.c:869
+premium-misra-c-2025-2.7:*/workspace/all/common/scaler.c:869
+
+# workspace/all/common/utils.c
+# a feature-test macro: glibc's headers read it (strcasestr), not this file
+premium-misra-c-2025-2.5:*/workspace/all/common/utils.c:5
+# tested for NULL by the loop condition
+premium-cert-err33-c:*/workspace/all/common/utils.c:113
+# size is a non-negative long (at most LONG_MAX, below SIZE_MAX), so size + 1 can't wrap
+premium-cert-int30-c:*/workspace/all/common/utils.c:307
+# strtol reports errors through end and errno, both tested below
+premium-cert-err33-c:*/workspace/all/common/utils.c:333
+# prev indexes the string, so prev + 1 + strcspn() is at most its length
+premium-cert-int30-c:*/workspace/all/common/utils.c:397
+# exit, not a return: 15.5 limits return statements
+premium-misra-c-2025-15.5:*/workspace/all/common/utils.c:423
+premium-misra-c-2025-15.5:*/workspace/all/common/utils.c:433
+premium-misra-c-2025-15.5:*/workspace/all/common/utils.c:443
+premium-misra-c-2025-15.5:*/workspace/all/common/utils.c:453
+# _exit, not a return: the child ends here only if the program couldn't be run
+premium-misra-c-2025-15.5:*/workspace/all/common/utils.c:550
+# value, end and errno are tested on the next line
+premium-cert-err33-c:*/workspace/all/common/utils.c:584
+
+# workspace/all/info/info.c
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/info/info.c:38
+
+# workspace/all/minarch/ma_cheats.c
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minarch/ma_cheats.c:39
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minarch/ma_cheats.c:53
+premium-cert-err33-c:*/workspace/all/minarch/ma_cheats.c:195
+
+# workspace/all/minarch/minarch.c
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minarch/minarch.c:34
+# a thread start routine returns void * (pthread_create), and 17.10 allows _Noreturn on void functions only
+premium-misra-c-2025-17.11:*/workspace/all/minarch/minarch.c:48
+# new zeroed memory, nothing const is modified
+premium-cert-exp40-c:*/workspace/all/minarch/minarch.c:122
+# libretro API type: libretro.h declares it a function pointer typedef, with unsigned
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:187
+premium-misra-c-2025-8.1:*/workspace/all/minarch/minarch.c:187
+premium-misra-c-2025-dir-4.6:*/workspace/all/minarch/minarch.c:187
+# ferror is tested on the next line, 0 bytes ends the loop
+premium-cert-err33-c:*/workspace/all/minarch/minarch.c:249
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:283
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:438
+# also named in config's file-scope initializer below, which cppcheck doesn't count
+premium-misra-c-2025-8.9:*/workspace/all/minarch/minarch.c:884
+premium-misra-c-2025-8.9:*/workspace/all/minarch/minarch.c:890
+premium-misra-c-2025-8.9:*/workspace/all/minarch/minarch.c:953
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:1225
+# strstr found tmp in key, at or after it: key_len >= 0
+premium-cert-int31-c:*/workspace/all/minarch/minarch.c:1354
+# tested for NULL by the loop condition
+premium-cert-err33-c:*/workspace/all/minarch/minarch.c:1425
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minarch/minarch.c:1581
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:2481
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:2531
+# low is 0-65535 (masked); less JOYPAD_MASK_WRAP when over INT16_MAX, -32768-32767
+premium-cert-int31-c:*/workspace/all/minarch/minarch.c:2552
+# the | of signed constants is in libretro.h's macro (40 | RETRO_ENVIRONMENT_EXPERIMENTAL), an API constant
+premium-misra-c-2025-10.1:*/workspace/all/minarch/minarch.c:2870
+# the | of signed constants is in libretro.h's macro (47 | RETRO_ENVIRONMENT_EXPERIMENTAL), an API constant
+premium-misra-c-2025-10.1:*/workspace/all/minarch/minarch.c:2875
+# the | of signed constants is in libretro.h's macro (51 | RETRO_ENVIRONMENT_EXPERIMENTAL), an API constant
+premium-misra-c-2025-10.1:*/workspace/all/minarch/minarch.c:2888
+# a designated initializer ([index] = string literal), not an assignment: no side effects
+premium-misra-c-2025-13.1:*/workspace/all/minarch/minarch.c:3011
+premium-misra-c-2025-13.4:*/workspace/all/minarch/minarch.c:3011
+# downsample is a build-time switch, off on this device
+knownConditionTrueFalse:*/workspace/all/minarch/minarch.c:3290
+knownConditionTrueFalse:*/workspace/all/minarch/minarch.c:3515
+# pitch is at most FRAME_PITCH_MAX (tested on entry), so half of it fits
+premium-cert-int31-c:*/workspace/all/minarch/minarch.c:3539
+# the debug overlay draws into the core's frame (as MinUI always has): libretro passes it const
+premium-cert-exp05-c:*/workspace/all/minarch/minarch.c:3540
+premium-misra-c-2025-11.8:*/workspace/all/minarch/minarch.c:3540
+# downsample is a build-time switch, off on this device
+knownConditionTrueFalse:*/workspace/all/minarch/minarch.c:3556
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3666
+premium-misra-c-2025-8.1:*/workspace/all/minarch/minarch.c:3666
+# retro_environment_t is the libretro API type (libretro.h declares unsigned)
+premium-misra-c-2025-dir-4.6:*/workspace/all/minarch/minarch.c:3666
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3667
+premium-misra-c-2025-8.1:*/workspace/all/minarch/minarch.c:3667
+# retro_video_refresh_t is the libretro API type (libretro.h declares unsigned)
+premium-misra-c-2025-dir-4.6:*/workspace/all/minarch/minarch.c:3667
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3668
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3669
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3670
+premium-cert-dcl05-c:*/workspace/all/minarch/minarch.c:3671
+premium-misra-c-2025-8.1:*/workspace/all/minarch/minarch.c:3671
+# retro_input_state_t is the libretro API type (libretro.h declares unsigned)
+premium-misra-c-2025-dir-4.6:*/workspace/all/minarch/minarch.c:3671
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minarch/minarch.c:3836
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:4410
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minarch/minarch.c:5545
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/all/minarch/minarch.c:5865
+# a remainder of a division by 1000000: within +-999999
+premium-cert-int31-c:*/workspace/all/minarch/minarch.c:6320
+# main's argv keeps the type the C standard gives it (char *argv[])
+constParameter:*/workspace/all/minarch/minarch.c:6355
+# errno is zeroed on the line above (the checker misses it when the call is in the if); signal reports failure through SIG_ERR
+premium-misra-c-2025-22.8:*/workspace/all/minarch/minarch.c:6380
+
+# workspace/all/minput/minput.c
+# x and y are constants (SCALE1 of the layout sizes)
+premium-cert-int32-c:*/workspace/all/minput/minput.c:94
+
+# workspace/all/minui/minui.c
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:322
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minui/minui.c:346
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:472
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:474
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:475
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:659
+# Recent_free frees the popped item, not recents
+premium-useAfterFree:*/workspace/all/minui/minui.c:670
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:736
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minui/minui.c:783
+premium-cert-err33-c:*/workspace/all/minui/minui.c:963
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:1051
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minui/minui.c:1070
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:1446
+# the pop frees the top Directory, not stack
+premium-useAfterFree:*/workspace/all/minui/minui.c:1639
+# tolower of a uint8_t gives that byte or its lower-case letter (0-255): the char it came from
+premium-cert-int31-c:*/workspace/all/minui/minui.c:1773
+# value is shifted right by one: at most INT32_MAX
+premium-cert-int31-c:*/workspace/all/minui/minui.c:1846
+# tested for NULL on the next line
+premium-cert-err33-c:*/workspace/all/minui/minui.c:1932
+# it returns: cppcheck takes one of its loops (on fgets, another call or a pointer) for an endless one
+premium-misra-c-2025-17.11:*/workspace/all/minui/minui.c:2019
+# the pops free Directories, not stack
+premium-useAfterFree:*/workspace/all/minui/minui.c:2057
+# text_y is an offset within the area, a few rows of pixels
+premium-cert-int32-c:*/workspace/all/minui/minui.c:2395
+# SDL_GetTicks times: the unsigned difference is meant to wrap
+premium-cert-int30-c:*/workspace/all/minui/minui.c:2454
+
+# workspace/all/say/say.c
+# main's argv keeps the type the C standard gives it (char *argv[])
+constParameter:*/workspace/all/say/say.c:14
+
+# workspace/trimuismart/keymon/keymon.c
+# both results are compared with NULL here
+premium-cert-err33-c:*/workspace/trimuismart/keymon/keymon.c:94
+# value and errno are tested on the next line
+premium-cert-err33-c:*/workspace/trimuismart/keymon/keymon.c:113
+# it returns EXIT_FAILURE when the input can't be opened: only the event loop is endless
+premium-misra-c-2025-17.11:*/workspace/trimuismart/keymon/keymon.c:246
+# ms times: the unsigned sum is meant to wrap (compared by difference)
+premium-cert-int30-c:*/workspace/trimuismart/keymon/keymon.c:305
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/trimuismart/keymon/keymon.c:315
+
+# workspace/trimuismart/libmsettings/msettings.c
+# shm_open is the last call and sets errno on failure (POSIX); the checker doesn't list it as errno-setting
+premium-misra-c-2025-22.10:*/workspace/trimuismart/libmsettings/msettings.c:65
+# _exit, not a return: the child ends here only if the program couldn't be run
+premium-misra-c-2025-15.5:*/workspace/trimuismart/libmsettings/msettings.c:213
+
+# workspace/trimuismart/platform/platform.c
+# exit, not a return: 15.5 limits return statements
+premium-misra-c-2025-15.5:*/workspace/trimuismart/platform/platform.c:119
+premium-misra-c-2025-15.5:*/workspace/trimuismart/platform/platform.c:278
+premium-misra-c-2025-15.5:*/workspace/trimuismart/platform/platform.c:291
+# a call, not a return (ion_alloc exits only when the mmap fails)
+premium-misra-c-2025-15.5:*/workspace/trimuismart/platform/platform.c:649
+# vid.height is positive: FIXED_HEIGHT or a height PLAT_resizeVideo accepted
+premium-cert-int31-c:*/workspace/trimuismart/platform/platform.c:682
+# vid.width is positive: FIXED_WIDTH or a width PLAT_resizeVideo accepted
+premium-cert-int31-c:*/workspace/trimuismart/platform/platform.c:683
+# an empty default: every value is handled by the cases above
+premium-misra-c-2025-16.4:*/workspace/trimuismart/platform/platform.c:920
+# SDL_GetTicks times: the unsigned difference is meant to wrap
+premium-cert-int30-c:*/workspace/trimuismart/platform/platform.c:949
+premium-cert-int30-c:*/workspace/trimuismart/platform/platform.c:988
+# the layout of the kernel's struct hci_dev_info, which the ioctl fills
+unusedStructMember:*/workspace/trimuismart/platform/platform.c:999
+unusedStructMember:*/workspace/trimuismart/platform/platform.c:1000
+unusedStructMember:*/workspace/trimuismart/platform/platform.c:1002

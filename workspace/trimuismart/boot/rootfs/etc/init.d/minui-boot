@@ -1,0 +1,27 @@
+#!/bin/sh
+# One-time setup before MinUI starts (busybox init's sysinit). Replaces the
+# stock rcS and rc.final: only what MinUI needs.
+
+mkdir -p /dev/pts /dev/shm
+mount -t devpts -o gid=5,mode=620 devpts /dev/pts
+mount -t tmpfs -o mode=1777 tmpfs /tmp
+mkdir -p /var/run /var/lock /var/log /tmp/run
+
+amixer -D hw:audiocodec cset name='SPK_L Mux' 0
+amixer -D hw:audiocodec cset name='SPK_R Mux' 0
+amixer -D hw:audiocodec cset name='Lineout volume' 30
+amixer -D hw:audiocodec cset name='Right Output Mixer DACR Switch' 1
+amixer -D hw:audiocodec cset name='Left Output Mixer DACL Switch' 1
+amixer -D hw:audiocodec cset name='digital volume' 0
+
+insmod /lib/modules/3.4.39/gpio_keys_polled.ko
+
+G=/sys/class/android_usb/android0
+if [ -x /bin/adbd ] && [ -d $G ]; then
+	echo 0 >$G/enable
+	echo 18d1 >$G/idVendor
+	echo D002 >$G/idProduct
+	echo adb >$G/functions
+	echo 1 >$G/enable
+	/bin/adbd -D &
+fi

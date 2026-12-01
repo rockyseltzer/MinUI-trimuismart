@@ -1,0 +1,30 @@
+diff --git a/Makefile b/Makefile
+index e3bf014..380a7fb 100644
+--- a/Makefile
++++ b/Makefile
+@@ -263,6 +263,25 @@ else ifeq ($(platform), miyoo)
+    CFLAGS += -fomit-frame-pointer -ffast-math -fno-unroll-loops -flto -mcpu=arm926ej-s
+    CFLAGS += -DFAST_ALIGNED_LSB_WORD_ACCESS
+ 
++# TRIMUI SMART (Allwinner V3, Cortex-A7)
++else ifeq ($(platform), trimuismart)
++   TARGET := $(TARGET_NAME)_libretro.so
++   CC = $(CROSS_COMPILE)gcc
++   CXX = $(CROSS_COMPILE)g++
++   AR = $(CROSS_COMPILE)ar
++   fpic := -fPIC
++   ARM_ASM = 1
++   ASM_CPU = 0
++   ASM_SPC700 = 0
++   SHARED := -shared -Wl,--version-script=libretro/link.T -Wl,--no-undefined
++   CFLAGS += -fomit-frame-pointer -ffast-math -fsingle-precision-constant -flto
++   CFLAGS += -marm -mtune=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard -mcpu=cortex-a7
++   CFLAGS += -DFAST_ALIGNED_LSB_WORD_ACCESS
++   LDFLAGS += -flto
++   ifeq (,$(DEBUG))
++      LDFLAGS += -s
++   endif
++
+ # Windows MSVC 2010 x64
+ else ifeq ($(platform), windows_msvc2010_x64)
+ 	CC  = cl.exe

@@ -1,0 +1,989 @@
+1941	1941 - Counter Attack (900227 World)
+1941j	1941 - Counter Attack (Japan)
+1941r1	1941 - Counter Attack (World)
+1941u	1941 - Counter Attack (900227 USA)
+1944	1944 - The Loop Master (000620 USA)
+1944ad	1944 - The Loop Master
+1944d	1944 - The Loop Master (000620 USA Phoenix Edition)
+1944j	1944 - The Loop Master (000620 Japan)
+19xx	19XX - The War Against Destiny (951207 USA)
+19xxa	19XX - The War Against Destiny (960104 Asia)
+19xxar1	19XX - The War Against Destiny (951207 Asia)
+19xxb	19XX - The War Against Destiny (951218 Brazil)
+19xxd	19XX - The War Against Destiny
+19xxh	19XX - The War Against Destiny (951218 Hispanic)
+19xxj	19XX - The War Against Destiny
+19xxjr1	19XX - The War Against Destiny (951225 Japan)
+19xxjr2	19XX - The War Against Destiny (951207 Japan)
+2020bb	2020 Super Baseball (Set 1)
+2020bba	2020 Super Baseball (Set 2)
+2020bbh	2020 Super Baseball (Set 3)
+3countb	3 Count Bout
+3countba	3 Count Bout
+3wondersb	Three Wonders (Bootleg Set 2, Wonder 3 910520 Etc)
+3wondersha	Three Wonders (Bootleg Set 3, Wonder 3 910520 Etc)
+3wondersh	Three Wonders (Bootleg Set 1, Wonder 3 910520 Etc)
+3wondersr1	Three Wonders (Wonder 3 910513 Etc)
+3wonders	Three Wonders (Wonder 3 910520 Etc)
+3wondersu	Three Wonders (Wonder 3 910520 USA)
+4play	4 Player Input Test
+alpham2	Alpha Mission II
+alpham2p	Alpha Mission II
+androdun	Andro Dunos (NGM-049)(NGH-049)
+aodk	Aggressors Of Dark Kombat
+aof2a	Art Of Fighting 2
+aof2	Art Of Fighting 2
+aof3	Art Of Fighting 3 - The Path Of The Warrior
+aof3k	Art Of Fighting 3 - The Path Of The Warrior
+aof	Art Of Fighting
+area88	Area 88 (Japan)
+area88r	Area 88 (Japan Resale Ver.)
+armwar1d	Armored Warriors (941011 Europe Phoenix Edition)
+armwara	Armored Warriors (941024 Asia)
+armwarar1	Armored Warriors (940920 Asia)
+armwar	Armored Warriors (941024 Europe)
+armwarr1	Armored Warriors (941011 Europe)
+armwaru1	Armored Warriors (940920 USA)
+armwaru	Armored Warriors (941024 USA)
+avspa	Alien Vs Predator (940520 Asia)
+avsp	Alien Vs Predator (940520 Euro)
+avspd	Alien Vs Predator (940520 Euro Phoenix Edition)
+avsph	Alien Vs Predator (940520 Hispanic)
+avspj	Alien Vs Predator (940520 Japan)
+avspu	Alien Vs Predator (940520 USA)
+b2b	Bang Bang Busters (2010 NCI Release)
+bakatono	Bakatonosama Mahjong Manyuuki (MOM-002)(MOH-002)
+bangbead	Bang Bead
+bangbedp	Bang Bead (Prototype?)
+batcira	Battle Circuit (970319 Asia)
+batcir	Battle Circuit (970319 Euro)
+batcird	Battle Circuit (970319 Euro Phoenix Edition)
+batcirj	Battle Circuit (970319 Japan)
+beast	Shadow Of The Beast (Neo Geo Demo)
+bjourney	Blue's Journey
+bjourneyh	Blue's Journey
+blazstar	Blazing Star
+breakers	Breakers
+breakrev	Breakers Revenge
+bstars2	Baseball Stars 2
+bstars	Baseball Stars Professional (NGM-002)
+bstarsh	Baseball Stars Professional (NGH-002)
+burningf	Burning Fight (NGM-018)(NGH-018)
+burningfh	Burning Fight (NGH-018)(US)
+burningfpa	Burning Fight (Prototype, Ver 23.3, 910326)
+burningfp	Burning Fight (Prototype, Older)
+captcommb2	Captain Commando
+captcommb	Captain Commando (Bootleg Set 1, 911014 Other Country)
+captcomm	Captain Commando (911202 Other Country)
+captcommj	Captain Commando (911202 Japan)
+captcommjr1	Captain Commando (910928 Japan)
+captcommr1	Captain Commando (911014 Other Country)
+captcommu	Captain Commando (910928 USA)
+cawingb2	Carrier Air Wing
+cawingbl	Carrier Air Wing
+cawing	Carrier Air Wing (U.S. Navy 901012 Etc)
+cawingj	U.S. Navy (901012 Japan)
+cawingr1	Carrier Air Wing (U.S. Navy 901009 Etc)
+cawingu	Carrier Air Wing (U.S. Navy 901130 USA)
+cawingur1	Carrier Air Wing (U.S. Navy 901012 USA)
+chikij	Chiki Chiki Boys (900619 Japan)
+choko	Choko (010820 Japan)
+cnbe	Codename - Blut Engel (2006-01-19)
+cndi	Chip N Dale (Intro Demo)
+columnsn	Columns (Neo Geo)
+cphd	Crouching Poney Hidden Dragon (DEMO)
+cps1demo	Chaos Demo (CPS-1)
+cps1frog	Frog Feast (CPS-1)
+crswd2bl	Crossed Swords 2 (Bootleg CD To Cartridge Conversion)
+crsword	Crossed Swords (ALM-002)(ALH-002)
+csclub1	Capcom Sports Club (970722 Euro)
+csclub1d	Capcom Sports Club (970722 Euro Phoenix Edition)
+cscluba	Capcom Sports Club (970722 Asia)
+csclub	Capcom Sports Club (971017 Euro)
+csclubh	Capcom Sports Club (970722 Hispanic)
+csclubj	Capcom Sports Club (970722 Japan)
+csclubjy	Capcom Sports Club (970722 Japan, Yellow Case)
+ct2k3sa	Crouching Tiger Hidden Dragon 2003 Super Plus Alternat
+ct2k3sp	Crouching Tiger Hidden Dragon 2003 Super Plus
+cthd2003	Crouching Tiger Hidden Dragon 2003 (Set 1)
+cthd2k3a	Crouching Tiger Hidden Dragon 2003 (Set 2)
+ctomaday	Captain Tomaday
+cworld2ja	Adventure Quiz Capcom World 2
+cworld2j	Adventure Quiz Capcom World 2 (920611 Japan)
+cworld2jb	Adventure Quiz Capcom World 2
+cyberlip	Cyber-Lip (NGM-010)
+cybots	Cyberbots - Fullmetal Madness (950424 Euro)
+cybotsj	Cyberbots - Fullmetal Madness (950420 Japan)
+cybotsjd	Cyberbots - Fullmetal Madness (Japan 950424)
+cybotsu	Cyberbots - Fullmetal Madness (950424 USA)
+cybotsud	Cyberbots - Fullmetal Madness
+daimakaib	Dai Makai-Mura (Bootleg, Japan)
+daimakai	Dai Makai-Mura (Japan)
+daimakair	Dai Makai-Mura (Japan Resale Ver.)
+ddsoma	Dungeons & Dragons - Shadow Over Mystara (960619 Asia)
+ddsomar1	Dungeons & Dragons - Shadow Over Mystara (960208 Asia)
+ddsomb	Dungeons & Dragons - Shadow Over Mystara
+ddsom	Dungeons & Dragons - Shadow Over Mystara (960619 Euro)
+ddsomh	Dungeons & Dragons - Shadow Over Mystara
+ddsomj	Dungeons & Dragons - Shadow Over Mystara
+ddsomjr1	Dungeons & Dragons - Shadow Over Mystara
+ddsomjr2	Dungeons & Dragons - Shadow Over Mystara
+ddsomr1	Dungeons & Dragons - Shadow Over Mystara (960223 Euro)
+ddsomr2	Dungeons & Dragons - Shadow Over Mystara (960209 Euro)
+ddsomr3	Dungeons & Dragons - Shadow Over Mystara (960208 Euro)
+ddsomud	Dungeons & Dragons - Shadow Over Mystara
+ddsomu	Dungeons & Dragons - Shadow Over Mystara (960619 USA)
+ddsomur1	Dungeons & Dragons - Shadow Over Mystara (960209 USA)
+ddtoda	Dungeons & Dragons - Tower Of Doom (940412 Asia)
+ddtodar1	Dungeons & Dragons - Tower Of Doom (940113 Asia)
+ddtodd	Dungeons & Dragons - Tower Of Doom
+ddtod	Dungeons & Dragons - Tower Of Doom (940412 Euro)
+ddtodh	Dungeons & Dragons - Tower Of Doom (940412 Hispanic)
+ddtodhr1	Dungeons & Dragons - Tower Of Doom (940125 Hispanic)
+ddtodhr2	Dungeons & Dragons - Tower Of Doom (940113 Hispanic)
+ddtodj	Dungeons & Dragons - Tower Of Doom (940412 Japan)
+ddtodjr1	Dungeons & Dragons - Tower Of Doom (940125 Japan)
+ddtodjr2	Dungeons & Dragons - Tower Of Doom (940113 Japan)
+ddtodr1	Dungeons & Dragons - Tower Of Doom (940113 Euro)
+ddtodu	Dungeons & Dragons - Tower Of Doom (940125 USA)
+ddtodur1	Dungeons & Dragons - Tower Of Doom (940113 USA)
+diggerma	Digger Man
+dimahoo	Dimahoo (000121 Euro)
+dimahoou	Dimahoo (000121 USA)
+dimahoud	Dimahoo (000121 USA Phoenix Edition)
+dinoa	Cadillacs & Dinosaurs (930223 Asia TW)
+dino	Cadillacs & Dinosaurs (930201 Etc)
+dinoeh	Cadillacs And Dinosaurs (Hack, 930201 Etc)
+dinoh	Cadillacs And Dinosaurs
+dinohc	Cadillacs And Dinosaurs
+dinohunt	Dinosaur Hunter (Chinese Bootleg, 930223 Asia TW)
+dinoj	Cadillacs Kyouryuu-Shinseiki (Cadillacs 930201 Japan)
+dinopic2	Cadillacs And Dinosaurs (Bootleg Set 2 (With PIC16c57)
+dinopic3	Cadillacs And Dinosaurs (Bootleg Set 3 (With PIC16c57)
+dinopic4	Cadillacs And Dinosaurs (Bootleg Set 4 (With PIC16c57)
+dinopic	Cadillacs And Dinosaurs (Bootleg Set 1 (With PIC16c57)
+dinot	Cadillacs And Dinosaurs Turbo
+dinotpic	Cadillacs And Dinosaurs Turbo
+dinou	Cadillacs & Dinosaurs (930201 USA)
+doubledr	Double Dragon (Neo-Geo)
+doubledrsp	Double Dragon (Special 2017, Hack)
+dragonsh	Dragon's Heaven (Development Board)
+dstlka	Darkstalkers - The Night Warriors (940705 Asia)
+dstlk	Darkstalkers - The Night Warriors (940705 Euro)
+dstlkh	Darkstalkers - The Night Warriors (940818 Hispanic)
+dstlku1d	Darkstalkers - The Night Warriors
+dstlku	Darkstalkers - The Night Warriors (940818 USA)
+dstlkur1	Darkstalkers - The Night Warriors (940705 USA)
+ducki	Duck Tales (Intro Demo)
+dwia	DarkWing Duck (Intro Demo, Alt)
+dwi	DarkWing Duck (Intro Demo)
+dynwara	Dynasty Wars (US Set 2)
+dynwar	Dynasty Wars (US Set 1)
+dynwarjr	Tenchi Wo Kurau (Japan Resale Ver.)
+dynwarj	Tenchi Wo Kurau (Japan)
+ecofghtra	Eco Fighters (931203 Asia)
+ecofghtrd	Eco Fighters (931203 World Phoenix Edition)
+ecofghtr	Eco Fighters (931203 Etc)
+ecofghtrh	Eco Fighters (931203 Hispanic)
+ecofghtru1	Eco Fighters (931203 USA)
+ecofghtru	Eco Fighters (940215 USA)
+eightman	Eight Man (NGM-025)(NGH-025)
+fatfurspa	Fatal Fury Special
+fatfursp	Fatal Fury Special
+fatfury1	Fatal Fury - King Of Fighters
+fatfury2a	Fatal Fury 2
+fatfury2	Fatal Fury 2
+fatfury3a	Fatal Fury 3 - Road To The Final Victory
+fatfury3	Fatal Fury 3 - Road To The Final Victory
+fbfrenzy	Football Frenzy (NGM-034)(NGH-034)
+fcrash	Final Crash (Bootleg (With 2xYM2203 + 2xMSM5205))
+ffighta	Final Fight (World, Set 2)
+ffightbla	Final Fight (Bootleg Set 2 (With 2xYM2203 + 2xMSM5205)
+ffightbl	Final Fight (Bootleg Set 1 (With 2xYM2203 + 2xMSM5205)
+ffight	Final Fight (World, Set 1)
+ffightj1	Final Fight (900112 Japan)
+ffightj2	Final Fight (900305 Japan)
+ffightj3	Final Fight (900405 Japan)
+ffightj4	Final Fight (900613 Japan)
+ffightj	Final Fight (Japan)
+ffightjh	Street Smart
+ffightu1	Final Fight (USA, Set 2)
+ffightu2	Final Fight (USA, Set 3)
+ffightua	Final Fight (900112 USA)
+ffightub	Final Fight (900424 USA)
+ffightuc	Final Fight (900613 USA)
+ffightu	Final Fight (USA, Set 1)
+fightfeva	Fight Fever (Set 2)
+fightfev	Fight Fever (Set 1)
+flipshot	Battle Flip Shot
+forgottna	Forgotten Worlds (World)
+forgottn	Forgotten Worlds (World, Newer)
+forgottnuaa	Forgotten Worlds (US, B-Board 88618B-2, Rev AA)
+forgottnua	Forgotten Worlds (US, B-Board 88618B-2, Rev A)
+forgottnuc	Forgotten Worlds (US, B-Board 88618B-2, Rev C)
+forgottnue	Forgotten Worlds (US, B-Board 88618B-2, Rev E)
+forgottnu	Forgotten Worlds (US, B-Board 88621B-2, Rev C)
+froman2b	Idol Mahjong - Final Romance 2 (Neo CD Conversion)
+fswords	Fighters Swords
+galaxyfg	Galaxy Fight - Universal Warriors
+ganbare	Ganbare! Marine Kun (Marine 2K0411 JPN)
+ganryu	Ganryu
+garoubl	Garou - Mark Of The Wolves (Bootleg)
+garou	Garou - Mark Of The Wolves (NGM-2530)
+garouha	Garou - Mark Of The Wolves (NGH-2530)
+garouh	Garou - Mark Of The Wolves (NGM-2530) (NGH-2530)
+garoup	Garou - Mark Of The Wolves (Prototype)
+ghostbi	Ghost Busters (Intro Demo)
+ghostlop	Ghostlop (Prototype)
+ghouls	Ghouls'n Ghosts (World)
+ghoulsu	Ghouls'n Ghosts (US)
+gigaman2	Gigaman 2: The Power Fighters (Bootleg)
+gigawinga	Giga Wing (990222 Asia)
+gigawingb	Giga Wing (990222 Brazil)
+gigawingd	Giga Wing (990222 USA Phoenix Edition)
+gigawing	Giga Wing (990222 USA)
+gigawingh	Giga Wing (990222 Hispanic)
+gigawingjd	Giga Wing (990223 Japan Phoenix Edition)
+gigawingj	Giga Wing (990223 Japan)
+gmahou	Great Mahou Daisakusen (000121 Japan)
+goalx3	Goal! Goal! Goal!
+gowcaizr	Voltage Fighter - Gowcaizer
+gpilots	Ghost Pilots (NGM-020)(NGH-020)
+gpilotsh	Ghost Pilots (NGH-020)(US)
+gpilotsp	Ghost Pilots (Prototype)
+gururin	Gururin
+halfway	Halfway To Hell: Progear Red Label
+hsf2a	Hyper Street Fighter II: The Anniversary Edition
+hsf2da	Hyper Street Fighter II: The Anniversary Edition
+hsf2d	Hyper Street Fighter II: The Anniversary Edition
+hsf2	Hyper Street Fighter II: The Anniversary Edition
+hsf2j1	Hyper Street Fighter II: The Anniversary Edition
+hsf2j	Hyper Street Fighter II: The Anniversary Edition
+ironclad	Choutetsu Brikin'ger - Iron Clad (Prototype)
+ironclado	Choutetsu Brikin'ger - Iron Clad (Prototype, Older)
+irrmaze	The Irritating Maze
+janshin	Jyanshin Densetsu - Quest Of Jongmaster
+jockeygpa	Jockey Grand Prix (Set 2)
+jockeygp	Jockey Grand Prix (Set 1)
+joyjoy	Puzzled
+jyangoku	Jyangokushi  -Haoh No Saihai- (990527 Japan)
+kabukikl	Far East Of Eden - Kabuki Klash
+karnovr	Karnov's Revenge
+kenseim	Ken Sei Mogura: Street Fighter II
+kf10thep	The King Of Fighters 10th Anniversary Extra Plus
+kf2k1pa	The King Of Fighters 2001 Plus
+kf2k1pls	The King Of Fighters 2001 Plus
+kf2k2mp2	The King Of Fighters 2002 Magic Plus II (Bootleg)
+kf2k2mp	The King Of Fighters 2002 Magic Plus (Bootleg)
+kf2k2pla	The King Of Fighters 2002 Plus (Bootleg Set 2)
+kf2k2plb	The King Of Fighters 2002 Plus (Bootleg Set 3)
+kf2k2plc	The King Of Fighters 2002 Super (Bootleg)
+kf2k2pls	The King Of Fighters 2002 Plus (Bootleg Set 1)
+kf2k2ps2	The King Of Fighters 2002
+kf2k3bla	The King Of Fighters 2003 (Bootleg Set 2)
+kf2k3bl	The King Of Fighters 2003 (Bootleg Set 1)
+kf2k3pl	The King Of Fighters 2004 Plus
+kf2k3upl	The King Of Fighters 2004 Ultra Plus (Bootleg)
+kf2k4pls	The King Of Fighters Special Edition 2004 Plus
+kf2k5uni	The King Of Fighters 10th Anniversary 2005 Unique
+kizuna	Kizuna Encounter - Super Tag Battle
+knightsb2	Knights Of The Round (Bootleg Set 2, 911127 Etc)
+knightsb3	Knights Of The Round (Bootleg Set 3, 911127 Japan)
+knightsb4	Knights Of The Round
+knightsb	Knights Of The Round
+knightsh2	Knights Of The Round (Hack Set 2, 911127 Etc)
+knightsh	Knights Of The Round (Hack Set 1)
+knightsja	Knights Of The Round (911127 Japan, B-Board 89625B-1)
+knightsj	Knights Of The Round (911127 Japan, B-Board 91634B-2)
+knights	Knights Of The Round (911127 Etc)
+knightsu	Knights Of The Round (911127 USA)
+kodb	The King Of Dragons (Bootleg, 910731 Etc)
+kodda	The King Of Dragons (Phoenix Bootleg, 910731 Etc)
+kodh	The King Of Dragons (Hack)
+kodja	The King Of Dragons (Japan 910805, B-Board 89625B-1)
+kodj	The King Of Dragons (Japan 910805, B-Board 90629B-3)
+kodr1	The King Of Dragons (910711 Etc)
+kodr2	The King Of Dragons (910731 Etc)
+kod	The King Of Dragons (910805 Etc)
+kodu	The King Of Dragons (US 910910)
+kof10th	The King Of Fighters 10th Anniversary (Bootleg)
+kof2000n	The King Of Fighters 2000 (Not Encrypted)
+kof2000ps2	The King Of Fighters 2000
+kof2000	The King Of Fighters 2000 (NGM-2570) (NGH-2570)
+kof2001h	The King Of Fighters 2001 (NGH-2621)
+kof2001	The King Of Fighters 2001 (NGM-262?)
+kof2002b	The King Of Fighters 2002 (Bootleg)
+kof2002	The King Of Fighters 2002 (NGM-2650)(NGH-2650)
+kof2003h	The King Of Fighters 2003 (NGH-2710)
+kof2003	The King Of Fighters 2003 (NGM-2710)
+kof2k4se	The King Of Fighters Special Edition 2004 (Bootleg)
+kof94	The King Of Fighters '94 (NGM-055)(NGH-055)
+kof95a	The King Of Fighters '95 (NGH-084, Alternate Board)
+kof95h	The King Of Fighters '95 (NGH-084)
+kof95sp	The King Of Fighters '95 (Special 2017, Hack)
+kof95	The King Of Fighters '95 (NGM-084)
+kof96ae20	The King Of Fighters '96
+kof96ae	The King Of Fighters '96
+kof96a	The King Of Fighters '96 (NGM-214, Alternate Board)
+kof96cn	The King Of Fighters '96
+kof96ep	The King Of Fighters '96
+kof96h	The King Of Fighters '96 (NGH-214)
+kof96	The King Of Fighters '96 (NGM-214)
+kof97cn	The King Of Fighters '97
+kof97h	The King Of Fighters '97 (NGH-2320)
+kof97k	The King Of Fighters '97 (Korean Release)
+kof97oro	The King Of Fighters '97 Oroshi Plus 2003
+kof97pla	The King Of Fighters '97 Plus 2003
+kof97pls	The King Of Fighters '97 Plus (Bootleg)
+kof97	The King Of Fighters '97 (NGM-2320)
+kof97xt	The King Of Fighters '97 - Final Battle (Hack)
+kof98ae2016	The King Of Fighters '98
+kof98ae	The King Of Fighters '98
+kof98a	The King Of Fighters '98 - The Slugfest
+kof98cb	The King Of Fighters '98 (Combo, Hack)
+kof98h	The King Of Fighters '98 - The Slugfest
+kof98ka	The King Of Fighters '98 - The Slugfest
+kof98k	The King Of Fighters '98 - The Slugfest
+kof98	The King Of Fighters '98 - The Slugfest
+kof99ae	The King Of Fighters '99 Anniversary Edition (Hack)
+kof99e	The King Of Fighters '99 - Millennium Battle (Earlier)
+kof99h	The King Of Fighters '99 - Millennium Battle
+kof99ka	The King Of Fighters '99 - Millennium Battle
+kof99k	The King Of Fighters '99 - Millennium Battle
+kof99p	The King Of Fighters '99 - Millennium Battle
+kof99	The King Of Fighters '99 - Millennium Battle
+kog	King Of Gladiator (The King Of Fighters '97 Bootleg)
+kogplus	King Of Gladiator Plus
+kotm2a	King Of The Monsters 2 - The Next Thing (Older)
+kotm2	King Of The Monsters 2 - The Next Thing (NGM-039)
+kotm2p	King Of The Monsters 2 - The Next Thing (Prototype)
+kotmh	King Of The Monsters (Set 2)
+kotm	King Of The Monsters (Set 1)
+lans2004	Lansquenet 2004 (Shock Troopers - 2nd Squad Bootleg)
+lastblada	The Last Blade
+lastbladh	The Last Blade
+lastbladsp	The Last Blade
+lastblad	The Last Blade
+lastbld2eh	The Last Blade 2
+lastbld2	The Last Blade 2
+lasthope	Last Hope
+lastsold	The Last Soldier (Korean Release Of The Last Blade)
+lbowling	League Bowling (NGM-019)(NGH-019)
+legendos	Legend Of Success Joe
+lhcdb	Last Hope CD Beta (Neo CD Conversion)
+lostwrld	Lost Worlds (Japan)
+lostwrldo	Lost Worlds (Japan Old Ver.)
+lresort	Last Resort
+lresortp	Last Resort (Prototype)
+ltorb1	Jonas Indiana And The Lost Temple Of RA (20050717)
+magdrop2	Magical Drop II
+magdrop3	Magical Drop III
+maglordh	Magician Lord (NGH-005)
+maglord	Magician Lord (NGM-005)
+mahretsu	Mahjong Kyo Retsuden (NGM-004)(NGH-004)
+marukodq	Chibi Marukochan Deluxe Quiz
+matrimbl	Matrimelee
+matrim	Matrimelee
+mbombdje	Muscle Bomber Duo - Heat Up Warriors (931206 Japan E)
+mbomberj	Muscle Bomber - The Body Explosion (930713 Japan)
+mbombrda	Muscle Bomber Duo - Ultimate Team Battle (931206 Asia)
+mbombrdh	Muscle Bomber Duo - Ultimate Team Battle
+mbombrdj	Muscle Bomber Duo - Heat Up Warriors (931206 Japan)
+mbombrd	Muscle Bomber Duo - Ultimate Team Battle (931206 Etc)
+mbombrdu	Muscle Bomber Duo - Ultimate Team Battle (931206 USA)
+megaman2a	Mega Man 2 - The Power Fighters (960708 Asia)
+megaman2h	Mega Man 2 - The Power Fighters (960712 Hispanic)
+megaman2	Mega Man 2 - The Power Fighters (960708 USA)
+megamana	Mega Man - The Power Battle (951006 Asia)
+megaman	Mega Man - The Power Battle (951006 USA)
+megamn2d	Mega Man 2 - The Power Fighters
+mercsj	Senjo No Ookami II (Ookami 2 900302 Japan)
+mercs	Mercs (900302 Etc)
+mercsu	Mercs (900608 USA)
+mercsur1	Mercs (900302 USA)
+miexchng	Money Puzzle Exchanger
+minasan	Minasanno Okagesamadesu! Daisugorokutaikai (MOM-001)
+mmancp2u	Mega Man - The Power Battle
+mmancp2ur1	Mega Man - The Power Battle
+mmatrixd	Mars Matrix (000412 USA Phoenix Edition)
+mmatrixj	Mars Matrix (000412 Japan)
+mmatrix	Mars Matrix (000412 USA)
+moshougi	Syougi No Tatsujin - Master Of Shougi
+mpangjd	Mighty! Pang (001011 Japan Phoenix Edition)
+mpangj	Mighty! Pang (001011 Japan)
+mpang	Mighty! Pang (001010 Euro)
+mpangr1	Mighty! Pang (000925 Euro)
+mpangu	Mighty! Pang (001010 USA)
+ms4plus	Metal Slug 4 Plus (Bootleg)
+ms5pcb	Metal Slug 5 (JAMMA PCB)
+ms5plus	Metal Slug 5 Plus (Bootleg)
+msha	Marvel Super Heroes (951024 Asia)
+mshb	Marvel Super Heroes (951117 Brazil)
+mshbr1	Marvel Super Heroes (951024 Brazil)
+mshh	Marvel Super Heroes (951117 Hispanic)
+mshj	Marvel Super Heroes (951117 Japan)
+mshjr1	Marvel Super Heroes (951024 Japan)
+msh	Marvel Super Heroes (951024 Euro)
+mshud	Marvel Super Heroes (951024 USA Phoenix Edition)
+mshu	Marvel Super Heroes (951024 USA)
+mshvsfa1	Marvel Super Heroes Vs Street Fighter (970620 Asia)
+mshvsfa	Marvel Super Heroes Vs Street Fighter (970625 Asia)
+mshvsfb1	Marvel Super Heroes Vs Street Fighter (970625 Brazil)
+mshvsfb	Marvel Super Heroes Vs Street Fighter (970827 Brazil)
+mshvsfh	Marvel Super Heroes Vs Street Fighter
+mshvsfj1	Marvel Super Heroes Vs Street Fighter (970702 Japan)
+mshvsfj2	Marvel Super Heroes Vs Street Fighter (970625 Japan)
+mshvsfj	Marvel Super Heroes Vs Street Fighter (970707 Japan)
+mshvsf	Marvel Super Heroes Vs Street Fighter (970625 Euro)
+mshvsfu1d	Marvel Super Heroes Vs Street Fighter
+mshvsfu1	Marvel Super Heroes Vs Street Fighter (970625 USA)
+mshvsfu	Marvel Super Heroes Vs Street Fighter (970827 USA)
+mslug2	Metal Slug 2 - Super Vehicle-001/II (NGM-2410)
+mslug2t	Metal Slug 2 Turbo (NGM-9410)
+mslug3a	Metal Slug 3 (NGM-2560, Earlier)
+mslug3b6	Metal Slug 6 (Metal Slug 3 Bootleg)
+mslug3h	Metal Slug 3 (NGH-2560)
+mslug3	Metal Slug 3 (NGM-2560)
+mslug3v	Metal Slug 3 (NGH-2560)
+mslug4h	Metal Slug 4 (NGH-2630)
+mslug4	Metal Slug 4 (NGM-2630)
+mslug5b	Metal Slug 5 (Bootleg)
+mslug5h	Metal Slug 5 (NGH-2680)
+mslug5	Metal Slug 5 (NGM-2680)
+mslug	Metal Slug - Super Vehicle-001
+mslugx	Metal Slug X - Super Vehicle-001 (NGM-2500)(NGH-2500)
+mswordj	Magic Sword (23.06.1990 Japan)
+msword	Magic Sword - Heroic Fantasy
+mswordr1	Magic Sword - Heroic Fantasy
+mswordu	Magic Sword - Heroic Fantasy (25.07.1990 USA)
+mtwinsb	Twins (Bootleg Of Mega Twins)
+mtwins	Mega Twins (Chiki Chiki Boys 900619 Etc)
+mutnat	Mutation Nation (NGM-014)(NGH-014)
+mvsca	Marvel Vs Capcom - Clash Of Super Heroes (980123 Asia)
+mvscar1	Marvel Vs Capcom - Clash Of Super Heroes (980112 Asia)
+mvscb	Marvel Vs Capcom - Clash Of Super Heroes
+mvsch	Marvel Vs Capcom - Clash Of Super Heroes
+mvscj	Marvel Vs Capcom - Clash Of Super Heroes
+mvscjr1	Marvel Vs Capcom - Clash Of Super Heroes
+mvscjsing	Marvel Vs Capcom - Clash Of Super Heroes
+mvsc	Marvel Vs Capcom - Clash Of Super Heroes (980123 Euro)
+mvscr1	Marvel Vs Capcom - Clash Of Super Heroes (980112 Euro)
+mvscud	Marvel Vs Capcom - Clash Of Super Heroes
+mvscu	Marvel Vs Capcom - Clash Of Super Heroes (980123 USA)
+mvscur1	Marvel Vs Capcom - Clash Of Super Heroes (971222 USA)
+nam1975	NAM-1975 (NGM-001)(NGH-001)
+ncombath	Ninja Combat (NGH-009)
+ncombat	Ninja Combat (NGM-009)
+ncommand	Ninja Commando
+nemoj	Nemo (90 11 20 Japan)
+nemo	Nemo (90 11 30 Etc)
+nemor1	Nemo (90 11 09 Etc)
+neo2500	Neo 2500 Demo
+neo3ddmo	NeoGeo 3D! Demo
+neobombe	Neo Bomberman
+neocdz	Neo Geo CDZ System
+neocstlv	Neo CastleVania Demo
+neocup98	Neo-Geo Cup '98 - The Road To The Victory
+neodemo	Chaos Demo (Neo Geo)
+neodrift	Neo Drift Out - New Technology
+neogalaga	Galaga Demo (Set 2)
+neogalag	Galaga Demo (Set 1)
+neogeo	Neo Geo
+neogeo	Neo Geo MVS System
+neomrdo	Neo Mr. Do!
+neonopon	Neo No Panepon (Beta)
+neoponga	Neo Pong (Ver 1.0)
+neopong	Neo Pong (Ver 1.1)
+neoprimo	Primo Demo
+neotet	NeoGeo 2-Player Tetris
+neothndr	Neo Thunder
+neoww2	WW2 Demo - Arcade Development Project
+ngem2k	NGEM2K (Beta 2006-01-18)
+ngfrog	Frog Feast (Neo Geo)
+ngftdemo	NGF Transparency Demo
+ninjamas	Ninja Master's - Haoh-ninpo-cho
+nitdbl	Nightmare In The Dark (Bootleg)
+nitd	Nightmare In The Dark
+nwarra	Night Warriors - Darkstalkers' Revenge (950302 Asia)
+nwarrb	Night Warriors - Darkstalkers' Revenge (950403 Brazil)
+nwarrh	Night Warriors - Darkstalkers' Revenge
+nwarr	Night Warriors - Darkstalkers' Revenge (950316 Euro)
+nwarrud	Night Warriors - Darkstalkers' Revenge
+nwarru	Night Warriors - Darkstalkers' Revenge (950406 USA)
+overtop	Over Top
+pang3b2	Pang! 3 (Bootleg Set 2, 950511 Euro)
+pang3b3	Pang! 3 (Bootleg Set 3, 950601 Euro)
+pang3b	Pang! 3 (Bootleg Set 1, 950511 Euro)
+pang3j	Pang! 3: Kaitou Tachi No Karei Na Gogo (950511 Japan)
+pang3	Pang! 3 (950601 Euro)
+pang3r1a	Pang! 3 (950511 Euro, Alt)
+pang3r1	Pang! 3 (950511 Euro)
+panicbom	Panic Bomber
+pbobbl2n	Puzzle Bobble 2
+pbobblenb	Puzzle Bobble
+pbobblen	Puzzle Bobble
+pfghtj	Pocket Fighter (970904 Japan)
+pgear	Powered Gear - Strategic Variant Armor Equipment
+pgearr1	Powered Gear - Strategic Variant Armor Equipment
+pgoal	Pleasure Goal
+pnickj	Pnickies (940608 Japan)
+pnicku	Pnickies (940608 USA)
+pnyaaa	Pochi And Nyaa (Ver 2.02)
+pnyaa	Pochi And Nyaa (Ver 2.00)
+poknight	Poker Night
+pokonyan	Pokonyan (Japan 940322)
+popbounc	Pop 'N Bounce
+preisle2	Prehistoric Isle 2
+progeara	Progear (010117 Asia)
+progearjbl	Progear No Arashi (010117 Japan, Decrypted Set)
+progearjd	Progear No Arashi (010117 Japan Phoenix Edition)
+progearj	Progear No Arashi (010117 Japan)
+progear	Progear (010117 USA)
+progearud	Progear(010117 USA Phoenix Edition)
+pspikes2	Power Spikes II (NGM-068)
+pulstar	Pulstar
+punipic2	The Punisher (Bootleg Set 2 (With PIC16c57), 930422 Et
+punipic3	The Punisher (Bootleg Set 3 (With PIC16c57), 930422 Et
+punipic	The Punisher (Bootleg Set 1 (With PIC16c57), 930422 Et
+punisherb	The Punisher (Bootleg, 930422 Etc)
+punisherbz	Biaofeng Zhanjing (Chinese Bootleg)
+punisherh	The Punisher (930422 Hispanic)
+punisherj	The Punisher (930422 Japan)
+punisher	The Punisher (930422 Etc)
+punisheru	The Punisher (930422 USA)
+puzzldpr	Puzzle De Pon! R!
+puzzledp	Puzzle De Pon!
+pzloop2j	Puzz Loop 2 (010226 Japan)
+pzloop2jr1	Puzz Loop 2 (010205 Japan)
+pzloop2	Puzz Loop 2 (010302 Euro)
+qadjr	Quiz & Dragons (940921 Japan Resale Ver.)
+qad	Quiz & Dragons (Capcom Quiz Game 920701 USA)
+qndream	Quiz Nanairo Dreams - Nijiirochou No Kiseki
+qtono2j	Quiz Tonosama No Yabou 2 Zenkoku-ban
+quizdai2	Quiz Meitantei Neo & Geo - Quiz Daisousa Sen Part 2
+quizdaisk	Quiz Daisousa Sen - The Last Count Down
+quizdais	Quiz Daisousa Sen - The Last Count Down (NGM-023)
+quizkofk	Quiz King Of Fighters (Korean Release)
+quizkof	Quiz King Of Fighters (SAM-080)(SAH-080)
+ragnagrd	Ragnagard
+rbff1a	Real Bout Fatal Fury
+rbff1k	Real Bout Fatal Fury
+rbff1	Real Bout Fatal Fury
+rbff2h	Real Bout Fatal Fury 2 - The Newcomers
+rbff2k	Real Bout Fatal Fury 2 - The Newcomers
+rbff2	Real Bout Fatal Fury 2 - The Newcomers
+rbffspeck	Real Bout Fatal Fury Special
+rbffspec	Real Bout Fatal Fury Special
+ridheroh	Riding Hero (Set 2)
+ridhero	Riding Hero (NGM-006)(NGH-006)
+ringdesta	Ring Of Destruction - Slammasters II (940831 Asia)
+ringdesth	Ring Of Destruction - Slammasters II (940902 Hispanic)
+ringdest	Ring Of Destruction - Slammasters II (940902 Euro)
+ringdstd	Ring Of Destruction - Slammasters II
+rmancp2j	Rockman: The Power Battle (950922 Japan)
+roboarma	Robo Army (Set 2)
+roboarmy	Robo Army (Set 1)
+robocopi	Robocop (Intro Demo)
+rockman2j	Rockman 2 - The Power Fighters (960708 Japan)
+rockmanj	Rockman - The Power Battle (950922 Japan)
+rotdh	Rage Of The Dragons (NGH-2640)
+rotd	Rage Of The Dragons (NGM-264?)
+s1945p	Strikers 1945 Plus
+samsh5spho	Samurai Shodown V Special
+samsh5sph	Samurai Shodown V Special
+samsh5sp	Samurai Shodown V Special
+samsho2ka	Saulabi Spirits
+samsho2k	Saulabi Spirits
+samsho2	Samurai Shodown II
+samsho2sp	Samurai Shodown II
+samsho3h	Samurai Shodown III
+samsho3	Samurai Shodown III
+samsho4k	Pae Wang Jeon Seol
+samsho4	Samurai Shodown IV - Amakusa's Revenge
+samsho4sp	Samurai Shodown IV - Amakusa's Revenge
+samsho5a	Samurai Shodown V
+samsho5b	Samurai Shodown V
+samsho5h	Samurai Shodown V
+samsho5	Samurai Shodown V
+samsho5x	Samurai Shodown V
+samshoa	Samurai Shodown
+samshoh	Samurai Shodown
+samsho	Samurai Shodown
+savagere	Savage Reign
+sbp	Super Bubble Pop
+sdodgeb	Super Dodge Ball
+sengoku2	Sengoku 2
+sengoku3a	Sengoku 3
+sengoku3	Sengoku 3
+sengoku3s	Sengoku 3
+sengokuh	Sengoku
+sengoku	Sengoku
+sf2acca	Street Fighter II' - Champion Edition
+sf2accp2	Street Fighter II' - Champion Edition
+sf2acc	Street Fighter II' - Champion Edition
+sf2amf2	Street Fighter II - Champion Edition
+sf2amf3	Street Fighter II - Champion Edition
+sf2amf4	Street Fighter II - Champion Edition
+sf2amf5	Street Fighter II - Champion Edition
+sf2amf6	Street Fighter II - Champion Edition
+sf2amf7	Street Fighter II - Champion Edition
+sf2amf8	Street Fighter II - Champion Edition
+sf2amf	Street Fighter II - Champion Edition
+sf2b2	Street Fighter II - The World Warrior
+sf2b3	Street Fighter II - The World Warrior
+sf2b4	Street Fighter II - The World Warrior
+sf2bhh	Street Fighter II' - Champion Edition
+sf2b	Street Fighter II - The World Warrior
+sf2cebltw	Street Fighter II' - Champion Edition
+sf2cebr	Street Fighter II' - Champion Edition
+sf2ceb	Street Fighter II': Champion Edition
+sf2ceeab2	Street Fighter II' - Champion Edition
+sf2ceeab3	Street Fighter II' - Champion Edition
+sf2ceeab4	Street Fighter II' - Champion Edition
+sf2ceeab5	Street Fighter II' - Champion Edition
+sf2ceeabl	Street Fighter II' - Champion Edition
+sf2ceea	Street Fighter II' - Champion Edition
+sf2ceh	Street Fighter II' - Champion Edition
+sf2cejab2	Street Fighter II' - Champion Edition
+sf2cejabl	Street Fighter II' - Champion Edition
+sf2ceja	Street Fighter II' - Champion Edition
+sf2cejb	Street Fighter II' - Champion Edition
+sf2cejc	Street Fighter II' - Champion Edition
+sf2ce	Street Fighter II' - Champion Edition
+sf2cet	Street Fighter II' - Champion Edition
+sf2ceuab10	Street Fighter II' - Champion Edition
+sf2ceuab2	Street Fighter II' - Champion Edition
+sf2ceuab3	Street Fighter II' - Champion Edition
+sf2ceuab4	Street Fighter II' - Champion Edition
+sf2ceuab5	Street Fighter II' - Champion Edition
+sf2ceuab6	Street Fighter II' - Champion Edition
+sf2ceuab7	Street Fighter II' - Champion Edition
+sf2ceuab8	Street Fighter II' - Champion Edition
+sf2ceuab9	Street Fighter II' - Champion Edition
+sf2ceuabl	Street Fighter II' - Champion Edition
+sf2ceua	Street Fighter II' - Champion Edition
+sf2ceub	Street Fighter II' - Champion Edition
+sf2ceucbl	Street Fighter II' - Champion Edition
+sf2ceuc	Street Fighter II' - Champion Edition
+sf2ceupl	Street Fighter II' - Champion Edition (UPL Bootleg)
+sf2dkot2	Street Fighter II' - Champion Edition
+sf2dongb	Street Fighter II': Champion Edition
+sf2ea	Street Fighter II - The World Warrior (910204 Etc)
+sf2ebbl2	Street Fighter II - The World Warrior
+sf2ebbl3	Street Fighter II - The World Warrior
+sf2ebbl	Street Fighter II - The World Warrior
+sf2eb	Street Fighter II - The World Warrior (910214 Etc)
+sf2ed	Street Fighter II - The World Warrior (910318 Etc)
+sf2ee	Street Fighter II - The World Warrior (910228 Etc)
+sf2em	Street Fighter II - The World Warrior (910129 Etc)
+sf2en	Street Fighter II - The World Warrior
+sf2hfjb2	Street Fighter II' Turbo - Hyper Fighting
+sf2hfjb	Street Fighter II' Turbo - Hyper Fighting
+sf2hfj	Street Fighter II' Turbo - Hyper Fighting
+sf2hf	Street Fighter II' - Hyper Fighting
+sf2hfub	Street Fighter II' - Hyper Fighting
+sf2hfu	Street Fighter II' - Hyper Fighting
+sf2j17	Street Fighter II - The World Warrior
+sf2ja	Street Fighter II - The World Warrior (910214 Japan)
+sf2jc	Street Fighter II - The World Warrior (910306 Japan)
+sf2jf	Street Fighter II - The World Warrior (910411 Japan)
+sf2jh	Street Fighter II - The World Warrior (910522 Japan)
+sf2jla	Street Fighter II - The World Warrior
+sf2jl	Street Fighter II - The World Warrior (920312 Japan)
+sf2j	Street Fighter II - The World Warrior
+sf2koryu2	Street Fighter II' - Xiang Long
+sf2koryu3	Street Fighter II' - Xiang Long
+sf2koryu	Street Fighter II' - Xiang Long
+sf2level	Street Fighter II' - Champion Edition
+sf2md	Street Fighter II' - Champion Edition
+sf2mdta	Street Fighter II' - Magic Delta Turbo
+sf2mdtb	Street Fighter II' - Magic Delta Turbo
+sf2mdtc	Street Fighter II' - Magic Delta Turbo
+sf2mdt	Street Fighter II' - Magic Delta Turbo
+sf2mega2	Street Fighter II' - Champion Edition
+sf2mega	Street Fighter II' - Champion Edition
+sf2qp1	Street Fighter II - The World Warrior
+sf2qp2	Street Fighter II - The World Warrior
+sf2rb2	Street Fighter II' - Champion Edition
+sf2rb3	Street Fighter II' - Champion Edition
+sf2rb4	Street Fighter II' - Champion Edition
+sf2rb5	Street Fighter II' - Champion Edition
+sf2rb6	Street Fighter II' - Champion Edition
+sf2rb	Street Fighter II' - Champion Edition
+sf2red2	Street Fighter II' - Champion Edition
+sf2redp2	Street Fighter II' - Champion Edition
+sf2red	Street Fighter II' - Champion Edition
+sf2rules	Street Fighter II - The World Warrior
+sf2sl73a	Street Fighter II' - Champion Edition
+sf2	Street Fighter II - The World Warrior (910522 Etc)
+sf2stt	Street Fighter II - The World Warrior
+sf2thndr2	Street Fighter II - The World Warrior
+sf2thndr	Street Fighter II - The World Warrior
+sf2tlona	Street Fighter II' - Champion Edition
+sf2tlonb	Street Fighter II' - Champion Edition
+sf2tlonc	Street Fighter II' - Champion Edition
+sf2ua	Street Fighter II - The World Warrior (910206 USA)
+sf2ub	Street Fighter II - The World Warrior (910214 USA)
+sf2uc	Street Fighter II - The World Warrior (910306 USA)
+sf2ud	Street Fighter II - The World Warrior (910318 USA)
+sf2ue	Street Fighter II - The World Warrior (910228 USA)
+sf2uf	Street Fighter II - The World Warrior (910411 USA)
+sf2ug	Street Fighter II - The World Warrior
+sf2uh	Street Fighter II - The World Warrior
+sf2ui	Street Fighter II - The World Warrior
+sf2uk	Street Fighter II - The World Warrior (911101 USA)
+sf2v0042	Street Fighter II' - Champion Edition
+sf2v0043	Street Fighter II' - Champion Edition
+sf2v004	Street Fighter II' - Champion Edition
+sf2yyc2	Street Fighter II' - Champion Edition
+sf2yyc	Street Fighter II' - Champion Edition
+sfa2	Street Fighter Alpha 2 (960229 Euro)
+sfa2ur1	Street Fighter Alpha 2 (960306 USA)
+sfa2u	Street Fighter Alpha 2 (960430 USA)
+sfa3b	Street Fighter Alpha 3 (980629 Brazil)
+sfa3hr1	Street Fighter Alpha 3 (980629 Hispanic)
+sfa3h	Street Fighter Alpha 3 (980904 Hispanic)
+sfa3	Street Fighter Alpha 3 (980904 Euro)
+sfa3ud	Street Fighter Alpha 3 (980904 USA Phoenix Edition)
+sfa3ur1	Street Fighter Alpha 3 (980629 USA)
+sfa3us	Street Fighter Alpha 3 (980616 USA, SAMPLE Version)
+sfa3u	Street Fighter Alpha 3 (980904 USA)
+sfach	Street Fighter Alpha
+sfad	Street Fighter Alpha - Warriors' Dreams
+sfar1	Street Fighter Alpha - Warriors' Dreams (950718 Euro)
+sfar2	Street Fighter Alpha - Warriors' Dreams (950627 Euro)
+sfar3	Street Fighter Alpha - Warriors' Dreams (950605 Euro)
+sfa	Street Fighter Alpha - Warriors' Dreams (950727 Euro)
+sfaud	Street Fighter Alpha - Warriors' Dreams
+sfau	Street Fighter Alpha - Warriors' Dreams (950627 USA)
+sfz2ad	Street Fighter Zero 2 (960227 Asia Phoenix Edition)
+sfz2alb	Street Fighter Zero 2 Alpha (960813 Brazil)
+sfz2ald	Street Fighter Zero 2 Alpha
+sfz2alh	Street Fighter Zero 2 Alpha (960813 Hispanic)
+sfz2alj	Street Fighter Zero 2 Alpha (960805 Japan)
+sfz2al	Street Fighter Zero 2 Alpha (960826 Asia)
+sfz2a	Street Fighter Zero 2 (960227 Asia)
+sfz2br1	Street Fighter Zero 2 (960304 Brazil)
+sfz2b	Street Fighter Zero 2 (960531 Brazil)
+sfz2h	Street Fighter Zero 2 (960304 Hispanic)
+sfz2jd	Street Fighter Zero 2 (960227 Japan Phoenix Edition)
+sfz2jr1	Street Fighter Zero 2 (960227 Japan)
+sfz2j	Street Fighter Zero 2 (960430 Japan)
+sfz2n	Street Fighter Zero 2 (960229 Oceania)
+sfz3ar1	Street Fighter Zero 3 (980701 Asia)
+sfz3a	Street Fighter Zero 3 (980904 Asia)
+sfz3jr1	Street Fighter Zero 3 (980727 Japan)
+sfz3jr2d	Street Fighter Zero 3 (980629 Japan Phoenix Edition)
+sfz3jr2	Street Fighter Zero 3 (980629 Japan)
+sfz3j	Street Fighter Zero 3 (980904 Japan)
+sfzach	Street Fighter Zero (CPS Changer, 950925 Asia)
+sfzar1	Street Fighter Zero (950605 Asia)
+sfza	Street Fighter Zero (950627 Asia)
+sfzbch	Street Fighter Zero (CPS Changer, 950727 Brazil)
+sfzbr1	Street Fighter Zero (950727 Brazil)
+sfzb	Street Fighter Zero (951109 Brazil)
+sfzch	Street Fighter Zero (CPS Changer, 951020 Japan)
+sfzech	Street Fighter Zero (CPS Changer, 950727 Euro)
+sfzhch	Street Fighter Zero (CPS Changer, 950727 Hispanic)
+sfzhr1	Street Fighter Zero (950627 Hispanic)
+sfzh	Street Fighter Zero (950718 Hispanic)
+sfzjr1	Street Fighter Zero (950627 Japan)
+sfzjr2	Street Fighter Zero (950605 Japan)
+sfzj	Street Fighter Zero (950727 Japan)
+sgemfa	Super Gem Fighter Mini Mix (970904 Asia)
+sgemfd	Super Gem Fighter Mini Mix
+sgemfh	Super Gem Fighter Mini Mix (970904 Hispanic)
+sgemf	Super Gem Fighter Mini Mix (970904 USA)
+sgyxz	Sangokushi II: Sanguo Yingxiong Zhuan
+shocktr2	Shock Troopers - 2nd Squad
+shocktroa	Shock Troopers (Set 2)
+shocktro	Shock Troopers (Set 1)
+slammasa	Saturday Night Slam Masters (Slam Masters 930301 Asia)
+slammash	Saturday Night Slam Masters
+slammast	Saturday Night Slam Masters (Slam Masters 930713 Etc)
+slammastu	Saturday Night Slam Masters (Slam Masters 930713 USA)
+slampic	Saturday Night Slam Masters (Bootleg (With PIC16c57),
+smbombr1	Super Muscle Bomber - The International Blowout
+smbomb	Super Muscle Bomber - The International Blowout
+socbrawlh	Soccer Brawl (NGH-031)
+socbrawl	Soccer Brawl (NGM-031)
+sonicwi2	Aero Fighters 2
+sonicwi3	Aero Fighters 3
+spf2ta	Super Puzzle Fighter II Turbo
+spf2td	Super Puzzle Fighter II Turbo
+spf2th	Super Puzzle Fighter II Turbo
+spf2t	Super Puzzle Fighter II Turbo
+spf2tu	Super Puzzle Fighter II Turbo
+spf2xjd	Super Puzzle Fighter II X
+spf2xj	Super Puzzle Fighter II X
+spidermi	Spiderman (Intro Demo)
+spinmast	Spin Master
+ssf2ar1	Super Street Fighter II - The New Challengers
+ssf2a	Super Street Fighter II - The New Challengers
+ssf2d	Super Street Fighter II - The New Challengers
+ssf2h	Super Street Fighter II - The New Challengers
+ssf2jr1	Super Street Fighter II - The New Challengers
+ssf2jr2	Super Street Fighter II - The New Challengers
+ssf2j	Super Street Fighter II - The New Challengers
+ssf2r1	Super Street Fighter II - The New Challengers
+ssf2	Super Street Fighter II - The New Challengers
+ssf2tad	Super Street Fighter II Turbo
+ssf2ta	Super Street Fighter II Turbo
+ssf2tba	Super Street Fighter II - The Tournament Battle
+ssf2tbd	Super Street Fighter II - The Tournament Battle
+ssf2tbh	Super Street Fighter II - The Tournament Battle
+ssf2tbj1	Super Street Fighter II - The Tournament Battle
+ssf2tbj	Super Street Fighter II - The Tournament Battle
+ssf2tbr1	Super Street Fighter II - The Tournament Battle
+ssf2tb	Super Street Fighter II - The Tournament Battle
+ssf2tbu	Super Street Fighter II - The Tournament Battle
+ssf2td	Super Street Fighter II Turbo
+ssf2th	Super Street Fighter II Turbo
+ssf2t	Super Street Fighter II Turbo
+ssf2tur1	Super Street Fighter II Turbo
+ssf2tu	Super Street Fighter II Turbo
+ssf2ud	Super Street Fighter II - The New Challengers
+ssf2u	Super Street Fighter II - The New Challengers
+ssf2xjr1d	Super Street Fighter II X - Grand Master Challenge
+ssf2xjr1r	Super Street Fighter II X - Grand Master Challenge
+ssf2xjr1	Super Street Fighter II X - Grand Master Challenge
+ssf2xj	Super Street Fighter II X - Grand Master Challenge
+ssideki2	Super Sidekicks 2 - The World Championship
+ssideki3	Super Sidekicks 3 - The Next Glory
+ssideki4	The Ultimate 11 - The SNK Football Championship
+ssideki	Super Sidekicks
+stakwin2	Stakes Winner 2
+stakwin	Stakes Winner
+strhoop	Street Hoop
+striderjr	Strider Hiryu (Japan Resale Ver.)
+striderj	Strider Hiryu (Japan)
+strider	Strider (US Set 1)
+striderua	Strider (US Set 2)
+strideruc	Strider (US, Street Fighter II Conversion)
+superspy	The Super Spy (NGM-011)(NGH-011)
+svcboot	SNK Vs. Capcom - SVC Chaos (Bootleg)
+svcpcba	SNK Vs. Capcom - SVC Chaos (JAMMA PCB, Set 2)
+svcpcb	SNK Vs. Capcom - SVC Chaos (JAMMA PCB, Set 1)
+svcplusa	SNK Vs. Capcom - SVC Chaos Plus (Bootleg Set 2)
+svcplus	SNK Vs. Capcom - SVC Chaos Plus (Bootleg Set 1)
+svc	SNK Vs. Capcom - SVC Chaos (NGM-2690)(NGH-2690)
+svcsplus	SNK Vs. Capcom - SVC Chaos Super Plus (Bootleg)
+syscheck	Neo System Check (Ver 1.0b)
+timesupd	Time's Up Demo
+tmntia	Teenage Mutant Ninja Turtles (Intro Demo, Alt)
+tmnti	Teenage Mutant Ninja Turtles (Intro Demo)
+tophuntrh	Top Hunter - Roddy & Cathy (NGH-046)
+tophuntr	Top Hunter - Roddy & Cathy (NGM-046)
+totc	Treasure Of The Caribbean
+tpgolf	Top Player's Golf (NGM-003)(NGH-003)
+trally	Thrash Rally (ALM-003)(ALH-003)
+turfmast	Neo Turf Masters
+twinspri	Twinkle Star Sprites
+twsoc96	Tecmo World Soccer '96
+uecology	Ultimate Ecology (931203 Japan)
+unsquad	U.N. Squadron (US)
+vampja	Vampire - The Night Warriors (940705 Japan, Alt)
+vampjr1	Vampire - The Night Warriors (940630 Japan)
+vampj	Vampire - The Night Warriors (940705 Japan)
+varthb	Varth - Operation Thunderstorm (Bootleg, 920612 Etc)
+varthjr	Varth - Operation Thunderstorm
+varthj	Varth - Operation Thunderstorm (920714 Japan)
+varthr1	Varth - Operation Thunderstorm (920612 Etc)
+varthu	Varth - Operation Thunderstorm (920612 USA)
+varth	Varth - Operation Thunderstorm (920714 Etc)
+vhunt2d	Vampire Hunter 2 - Darkstalkers Revenge
+vhunt2r1	Vampire Hunter 2 - Darkstalkers Revenge (970913 Japan)
+vhunt2	Vampire Hunter 2 - Darkstalkers Revenge (970929 Japan)
+vhuntjr1s	Vampire Hunter - Darkstalkers' Revenge
+vhuntjr1	Vampire Hunter - Darkstalkers' Revenge (950307 Japan)
+vhuntjr2	Vampire Hunter - Darkstalkers' Revenge (950302 Japan)
+vhuntj	Vampire Hunter - Darkstalkers' Revenge (950316 Japan)
+viewpoin	Viewpoint
+vliner53	V-Liner (V0.53)
+vliner54	V-Liner (V0.54)
+vliner6e	V-Liner (V0.6e)
+vliner7e	V-Liner (V0.7e)
+vliner	V-Liner (V0.7a)
+vsav2d	Vampire Savior 2 - The Lord Of Vampire
+vsav2	Vampire Savior 2 - The Lord Of Vampire (970913 Japan)
+vsava	Vampire Savior - The Lord Of Vampire (970519 Asia)
+vsavd	Vampire Savior - The Lord Of Vampire
+vsavh	Vampire Savior - The Lord Of Vampire (970519 Hispanic)
+vsavj	Vampire Savior - The Lord Of Vampire (970519 Japan)
+vsavu	Vampire Savior - The Lord Of Vampire (970519 USA)
+vsav	Vampire Savior - The Lord Of Vampire (970519 Euro)
+wakuwak7	Waku Waku 7
+wh1ha	World Heroes (Set 3)
+wh1h	World Heroes (ALH-005)
+wh1	World Heroes (ALM-005)
+wh2h	World Heroes 2 (ALH-006)
+wh2ja	World Heroes 2 Jet (ADM-007)
+wh2j	World Heroes 2 Jet (ADM-007)(ADH-007)
+wh2	World Heroes 2 (ALM-006)(ALH-006)
+whp	World Heroes Perfect
+willowj	Willow (Japan, Japanese)
+willowuo	Willow (USA Old Ver.)
+willowu	Willow (USA)
+willow	Willow (World)
+wjammers	Windjammers
+wof3jsa	Sangokushi II: San Jian Sheng
+wof3js	Sangokushi II: San Jian Sheng
+wof3sja	Sangokushi II: San Sheng Jian
+wof3sj	Sangokushi II: San Sheng Jian
+wofabl	Sangokushi II (Bootleg)
+wofaha	Sangokushi II (Hack Set 2, 921005 Asia)
+wofahb	Sangokushi II (Hack Set 3, 921005 Asia)
+wofah	Sangokushi II (Hack Set 1, 921005 Asia)
+wofa	Sangokushi II (921005 Asia)
+wofb	Warriors Of Fate (Bootleg, 921002 Etc)
+wofchdx	Sangokushi III Gaiden: Kakou-On's Revenge DX (Hack)
+wofch	Tenchi Wo Kurau II - Sekiheki No Tatakai
+woffr	Warriors Of Fate (French Translation)
+wofha	Sangokushi II: Sanguo Yingxiong Zhuan
+wofhfh	Sangokushi II: Huo Fenghuang
+wofh	Sangokushi II: Sanguo Yingxiong Zhuan
+wofjh	Tenchi Wo Kurau II - Sekiheki No Tatakai
+wofj	Tenchi Wo Kurau II - Sekiheki No Tatakai
+wofr1	Warriors Of Fate (921002 Etc)
+wofsja	Sangokushi II: Sheng Jian Sanguo
+wofsjb	Sangokushi II: Sheng Jian Sanguo
+wofsjc	Sangokushi II: Sheng Jian Sanguo
+wofsj	Sangokushi II: Sheng Jian Sanguo
+wofu	Warriors Of Fate (921031 USA)
+wof	Warriors Of Fate (921031 Etc)
+wonder3	Wonder 3 (910520 Japan)
+xmcotaar1	X-Men - Children Of The Atom (941219 Asia)
+xmcotaar2	X-Men - Children Of The Atom (941217 Asia)
+xmcotaa	X-Men - Children Of The Atom (950105 Asia)
+xmcotab	X-Men - Children Of The Atom (950331 Brazil)
+xmcotahr1	X-Men - Children Of The Atom (950105 Hispanic)
+xmcotah	X-Men - Children Of The Atom (950331 Hispanic)
+xmcotaj1	X-Men - Children Of The Atom (941222 Japan)
+xmcotaj2	X-Men - Children Of The Atom (941219 Japan)
+xmcotaj3	X-Men - Children Of The Atom (941217 Japan)
+xmcotajr	X-Men - Children Of The Atom
+xmcotaj	X-Men - Children Of The Atom (950105 Japan)
+xmcotar1d	X-Men - Children Of The Atom
+xmcotar1	X-Men - Children Of The Atom (950105 Euro)
+xmcotau	X-Men - Children Of The Atom (950105 USA)
+xmcota	X-Men - Children Of The Atom (950331 Euro)
+xmvsfar1	X-Men Vs Street Fighter (961004 Asia)
+xmvsfar2	X-Men Vs Street Fighter (960919 Asia)
+xmvsfar3	X-Men Vs Street Fighter (960910 Asia)
+xmvsfa	X-Men Vs Street Fighter (961023 Asia)
+xmvsfb	X-Men Vs Street Fighter (961023 Brazil)
+xmvsfh	X-Men Vs Street Fighter (961004 Hispanic)
+xmvsfjr1	X-Men Vs Street Fighter (961004 Japan)
+xmvsfjr2	X-Men Vs Street Fighter (960910 Japan)
+xmvsfjr3	X-Men Vs Street Fighter (960909 Japan)
+xmvsfj	X-Men Vs Street Fighter (961023 Japan)
+xmvsfr1	X-Men Vs Street Fighter (960910 Euro)
+xmvsfu1d	X-Men Vs Street Fighter (961004 USA Phoenix Edition)
+xmvsfur1	X-Men Vs Street Fighter (961004 USA)
+xmvsfur2	X-Men Vs Street Fighter (960910 USA)
+xmvsfu	X-Men Vs Street Fighter (961023 USA)
+xmvsf	X-Men Vs Street Fighter (961004 Euro)
+zedblade	Zed Blade
+zintrckb	Zintrick
+zintrkcd	Zintrick
+zupapa	Zupapa!

@@ -1,0 +1,199 @@
+#!/bin/sh
+# MinUI's initrd (rdinit=/init). U-Boot loaded it and the stock kernel from
+# the SD card. This finds the card, runs USB storage mode if Tools > USB
+# Storage asked for it, applies a pending update (MinUI-update.zip from Tools >
+# Update MinUI, or MinUI.zip), mounts the root filesystem (a squashfs file on
+# the card, with a RAM layer on top so it's writable) and hands over to it.
+#
+# The internal eMMC is never touched: the boot area's U-Boot hides it from
+# Linux, and only mmcblk0 is used, after checking that it's an SD card.
+# Log: .userdata/trimuismart/logs/initrd.txt on the card.
+
+export PATH=/bin:/sbin
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t devtmpfs devtmpfs /dev
+
+SD=/sd
+NEW=/newroot
+BOOT=$SD/.system/trimuismart/boot
+LOG=/initrd.txt
+exec >$LOG 2>&1
+echo "MinUI initrd, $(cat /proc/uptime)"
+cat /proc/cmdline
+dmesg | grep -m1 "RGB init"
+
+save_log() {
+	grep -q " $SD " /proc/mounts || return 0
+	mkdir -p "$SD/.userdata/trimuismart/logs"
+	cp $LOG "$SD/.userdata/trimuismart/logs/initrd.txt"
+	sync
+}
+
+fail() {
+	echo "FAILED: $1"
+	save_log
+	[ -x /bin/adbd ] && start_adb
+	while :; do sleep 3600; done
+}
+
+start_adb() {
+	G=/sys/class/android_usb/android0
+	[ -d $G ] || return 0
+	echo 0 >$G/enable
+	echo 18d1 >$G/idVendor
+	echo D002 >$G/idProduct
+	echo adb >$G/functions
+	echo 1 >$G/enable
+	/bin/adbd -D &
+}
+
+i=0
+while [ ! -b /dev/mmcblk0p1 ] && [ $i -lt 50 ]; do
+	sleep 0.1
+	i=$((i + 1))
+done
+[ -b /dev/mmcblk0p1 ] || fail "no /dev/mmcblk0p1"
+TYPE=$(cat /sys/block/mmcblk0/device/type 2>/dev/null)
+[ "$TYPE" = SD ] || fail "mmcblk0 is '$TYPE', not an SD card"
+mkdir -p $SD
+
+show() {
+	[ -f "/screens/$1.gz" ] || return 0
+	zcat "/screens/$1.gz" >/tmp/screen
+	cat /tmp/screen /tmp/screen >/dev/fb0 2>/dev/null
+	rm -f /tmp/screen
+}
+
+MARK=.userdata/trimuismart/clean-shutdown
+mount -t vfat -o ro /dev/mmcblk0p1 $SD || fail "can't mount the card"
+CLEAN=""
+[ -f $SD/$MARK ] && CLEAN=1
+umount $SD
+if [ -z "$CLEAN" ]; then
+	echo "card not left clean: checking it at $(cat /proc/uptime)"
+	show checking
+	fsck.fat -a /dev/mmcblk0p1
+	echo "fsck.fat: exit $? at $(cat /proc/uptime)"
+fi
+
+mount -t vfat -o iocharset=utf8,errors=continue /dev/mmcblk0p1 $SD || fail "can't mount the card"
+echo "card mounted at $(cat /proc/uptime)"
+rm -f $SD/$MARK
+sync
+
+USB_FLAG=$SD/.userdata/trimuismart/usb-storage
+G=/sys/class/android_usb/android0
+LUN=/sys/devices/platform/sunxi_usb_udc/gadget/lun0/file
+usb_storage() {
+	echo "USB storage mode at $(cat /proc/uptime)"
+	insmod /lib/gpio_keys_polled.ko
+	echo A,B,X,Y,L,R >/sys/module/gpio_keys_polled/parameters/button_config
+	rm -f /tmp/b
+	(
+		while [ ! -f /tmp/b ]; do
+			case "$(dd if=/dev/input/event0 bs=1024 count=1 2>/dev/null | hexdump -v -e '1/1 "%02x"')" in
+			*01001d0001000000*) touch /tmp/b ;;
+			esac
+		done
+	) &
+	KEYS=$!
+	echo 0 >$G/enable
+	echo mass_storage >$G/functions
+	echo 1 >$G/enable
+	SHOWN=""
+	SEEN=""
+	LOST=0
+	echo /dev/mmcblk0 >$LUN || echo "USB storage: can't export the card"
+	while [ -n "$(cat $LUN)" ]; do
+		STATE=$(cat $G/state)
+		if [ "$STATE" = CONFIGURED ]; then SCREEN=usb-on; SEEN=1; else SCREEN=usb-wait; fi
+		[ "$SCREEN" != "$SHOWN" ] && show $SCREEN && SHOWN=$SCREEN
+		if [ -f /tmp/b ]; then echo "USB storage: B pressed"; break; fi
+		if [ -n "$SEEN" ] && [ "$STATE" != CONFIGURED ]; then
+			LOST=$((LOST + 1))
+			[ $LOST -ge 6 ] && { echo "USB storage: computer gone ($STATE)"; break; }
+		else
+			LOST=0
+		fi
+		sleep 0.5
+		[ -z "$(cat $LUN)" ] && echo "USB storage: ejected by the computer"
+	done
+	show usb-done
+	echo "" >$LUN
+	echo 0 >$G/enable
+	touch /tmp/b
+	kill $KEYS 2>/dev/null
+	killall dd 2>/dev/null
+	rmmod gpio_keys_polled
+	echo "USB storage mode ended at $(cat /proc/uptime)"
+}
+if [ -f $USB_FLAG ]; then
+	rm -f $USB_FLAG
+	sync
+	umount $SD || fail "can't unmount the card for USB storage"
+	usb_storage
+	mount -t vfat -o iocharset=utf8,errors=continue /dev/mmcblk0p1 $SD || fail "can't mount the card"
+fi
+
+BAT=/sys/class/power_supply/lradc_battery
+UPDATES=1
+if { [ -f $SD/MinUI-update.zip ] || [ -f $SD/MinUI.zip ]; } && [ -f $BAT/capacity ] && [ -f $BOOT/rootfs.sqfs ]; then
+	i=0
+	while [ "$(cat $BAT/capacity)" -eq 0 ] && [ $i -lt 50 ]; do
+		sleep 0.1
+		i=$((i + 1))
+	done
+	CAP=$(cat $BAT/capacity)
+	VBUS=$(( ($(devmem 0x01C208A0 32) >> 14) & 1 ))
+	echo "battery: $CAP%, USB power $VBUS, at $(cat /proc/uptime)"
+	if [ "$VBUS" != 1 ] && [ "$CAP" -lt 20 ]; then
+		UPDATES=""
+		echo "update waits: battery low"
+	fi
+fi
+
+if [ -n "$UPDATES" ] && [ -f $SD/MinUI-update.zip ]; then
+	echo "updating from MinUI-update.zip"
+	show updating
+	if unzip -o $SD/MinUI-update.zip -x 'Bios/*' 'Roms/*' 'Saves/*' -d $SD >/dev/null; then
+		unzip -n $SD/MinUI-update.zip 'Bios/*' 'Roms/*' 'Saves/*' -d $SD >/dev/null
+		sync
+		rm -f $SD/MinUI-update.zip
+		echo "update unpacked"
+	else
+		rm -f $SD/MinUI.zip
+		echo "update failed; MinUI-update.zip left on the card"
+	fi
+	sync
+fi
+
+if [ -n "$UPDATES" ] && [ -f $SD/MinUI.zip ]; then
+	echo "updating from MinUI.zip"
+	show updating
+	if unzip -o $SD/MinUI.zip -d $SD >/dev/null; then
+		sync
+		rm -f $SD/MinUI.zip
+		echo "update applied"
+	else
+		echo "update failed; MinUI.zip left on the card"
+	fi
+	sync
+fi
+
+[ -f $BOOT/rootfs.sqfs ] || fail "MinUI files missing: copy MinUI.zip to the card, or flash the image again"
+mkdir -p /ro /rw $NEW
+mount -t squashfs -o loop,ro $BOOT/rootfs.sqfs /ro || fail "can't mount $BOOT/rootfs.sqfs"
+mount -t tmpfs -o mode=0755 tmpfs /rw
+mount -t overlayfs -o lowerdir=/ro,upperdir=/rw overlayfs:/rw $NEW || fail "can't mount the overlay"
+
+mkdir -p $NEW/mnt/SDCARD $NEW/rom $NEW/overlay
+echo "switching root at $(cat /proc/uptime)"
+save_log
+mount --move $SD $NEW/mnt/SDCARD
+mount --move /ro $NEW/rom
+mount --move /rw $NEW/overlay
+mount --move /dev $NEW/dev
+mount --move /sys $NEW/sys
+mount --move /proc $NEW/proc
+exec switch_root $NEW /sbin/init

@@ -1,0 +1,53 @@
+#!/bin/sh
+# usage: write-config [true|false]
+# Build wpa_supplicant's settings from wifi.txt on the card (one "ssid:password"
+# per line; # starts a comment) and put them where wpa_supplicant reads them.
+# With false, the settings have no networks. Used by launch.sh, and by on-boot
+# before Wi-Fi starts at boot.
+BIN_DIR="$(dirname "$0")"
+PAK_DIR="$(cd "$BIN_DIR/.." && pwd)"
+WIFI_TXT="$SDCARD_PATH/wifi.txt"
+CONF="$PAK_DIR/res/wpa_supplicant.conf"
+
+echo "Generating wpa_supplicant.conf"
+cp "$PAK_DIR/res/wpa_supplicant.conf.tmpl" "$CONF"
+
+if [ ! -f "$WIFI_TXT" ] && [ -f "$PAK_DIR/wifi.txt" ]; then
+    mv "$PAK_DIR/wifi.txt" "$WIFI_TXT"
+fi
+touch "$WIFI_TXT"
+
+if [ "${1:-true}" = true ]; then
+    priority=1
+    while IFS= read -r line || [ -n "$line" ]; do
+        line="${line%"$(printf '\r')"}"
+        case "$line" in
+        "" | "#"*) continue ;;
+        *:*) ;;
+        *) continue ;;
+        esac
+        ssid="$(printf '%s' "${line%%:*}" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+        psk="$(printf '%s' "${line#*:}" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+        [ -z "$ssid" ] && continue
+        {
+            echo "network={"
+            printf '    ssid="%s"\n' "$ssid"
+            if [ -n "$priority" ]; then
+                echo "    priority=1"
+                priority=""
+            fi
+            if [ -z "$psk" ]; then
+                echo "    key_mgmt=NONE"
+            else
+                printf '    psk="%s"\n' "$psk"
+            fi
+            echo "}"
+        } >>"$CONF"
+    done <"$WIFI_TXT"
+fi
+
+mkdir -p /etc/wifi/sockets
+if ! cp "$CONF" /etc/wifi/wpa_supplicant.conf; then
+    grep ' / \| /etc/wifi ' /proc/mounts
+    exit 1
+fi

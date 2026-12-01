@@ -1,0 +1,48 @@
+#!/bin/sh
+# Wi-Fi: powers the radio, starts wpa_supplicant with the saved config and
+# asks for an address.
+
+set -x
+BIN_DIR="$(dirname "$0")"
+PAK_DIR="$(dirname "$BIN_DIR")"
+PAK_NAME="$(basename "$PAK_DIR")"
+PAK_NAME="${PAK_NAME%.*}"
+
+export PATH="$PAK_DIR/bin/arm:$PAK_DIR/bin/$PLATFORM:$PAK_DIR/bin:$PATH"
+
+main() {
+    echo "Preparing to enable wifi..."
+    if command -v rfkill >/dev/null 2>&1; then
+        echo "Unblocking wireless..."
+        rfkill unblock wifi 2>/dev/null || true
+    fi
+
+    echo "Starting wpa_supplicant..."
+    killall -15 wpa_supplicant 2>/dev/null || true
+    killall -15 udhcpc 2>/dev/null || true
+
+    conf=$(devmem 0x01C20824 32)
+    conf=$(printf '0x%08X' "$(( conf & 0xfffff0ff | 0x00000100 ))")
+    devmem 0x01C20824 32 "$conf"
+    data=$(devmem 0x01C20834 32)
+    data=$(printf '0x%08X' "$(( data & 0xfffffffb | 0x00000004 ))")
+    devmem 0x01C20834 32 "$data"
+    if [ ! -e /sys/class/net/wlan0 ] && [ -e /proc/driver/sunxi-mmc.1/insert ]; then
+        echo 0 > /proc/driver/sunxi-mmc.1/insert
+        sleep 1
+        echo 1 > /proc/driver/sunxi-mmc.1/insert
+        sleep 2
+    fi
+
+    ifconfig wlan0 up || true
+    mkdir -p /etc/wifi/sockets
+    wpa_supplicant -B -D nl80211 -iwlan0 -c /etc/wifi/wpa_supplicant.conf -O /etc/wifi/sockets
+
+    if ! pgrep wpa_supplicant; then
+        echo "Failed to start wpa_supplicant"
+        return 1
+    fi
+    udhcpc -i wlan0 -s /usr/share/udhcpc/default.script -b -q &
+}
+
+main "$@"

@@ -1,0 +1,35 @@
+.DS_Store
+*.o
+*.so
+*.elf
+*.dtb
+*.zip
+
+build
+releases
+toolchains
+libretro-common
+
+**/cores/src
+**/cores/output
+**/boot/output
+
+**/other/unzip60
+**/other/DinguxCommander
+**/other/dosfstools
+
+**/tmp
+
+workspace/hash.txt
+workspace/readmes
+
+# prebuilt Bluetooth stack ships its ALSA plugins
+!skeleton/CARD/Tools/trimuismart/Bluetooth.pak/btstack/*.so
+
+# local-only notes, docs and tools (never pushed)
+private/
+tools/
+build-lint/
+# cppcheck output left next to sources when run without --cppcheck-build-dir
+*.dump
+*.ctu-info

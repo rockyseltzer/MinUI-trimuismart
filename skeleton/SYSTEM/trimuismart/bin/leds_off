@@ -1,0 +1,6 @@
+#!/bin/sh
+
+# the red LED flashes for low battery (see PLAT_setLowBatteryLED); leave it
+[ -f /tmp/low_battery ] || echo 0 > /sys/devices/platform/sunxi-led/leds/led1/brightness
+echo 0 > /sys/devices/platform/sunxi-led/leds/led2/brightness
+echo 0 > /sys/devices/platform/sunxi-led/leds/led3/brightness

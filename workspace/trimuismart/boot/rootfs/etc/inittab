@@ -1,0 +1,6 @@
+# MinUI standalone (busybox init). The stock rcS and its services never run:
+# they mount and write the internal eMMC.
+::sysinit:/etc/init.d/minui-boot
+::respawn:/etc/init.d/minui-run
+# restarts (Tools > USB Storage, Update MinUI): the card made safe first
+::shutdown:/etc/init.d/minui-stop

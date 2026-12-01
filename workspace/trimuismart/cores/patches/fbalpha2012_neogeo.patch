@@ -1,0 +1,25 @@
+diff --git forkSrcPrefix/src/burner/libretro/libretro.cpp forkDstPrefix/src/burner/libretro/libretro.cpp
+index 70f1903..007e1f1 100755
+--- forkSrcPrefix/src/burner/libretro/libretro.cpp
++++ forkDstPrefix/src/burner/libretro/libretro.cpp
+@@ -1254,7 +1254,19 @@ static bool open_archive()
+ #endif
+ 
+ 		if (ZipOpen(path) != 0)
+-			log_cb(RETRO_LOG_ERROR, "[FBA] Failed to find archive: %s, let's continue with other archives...\n", path);
++		{
++			// not next to the game: look in the BIOS folder (neogeo.zip lives in Bios/NEOGEO)
++			ZipClose();
++#if defined(_XBOX) || defined(_WIN32)
++			snprintf(path, sizeof(path), "%s\\%s", g_system_dir, rom_name);
++#else
++			snprintf(path, sizeof(path), "%s/%s", g_system_dir, rom_name);
++#endif
++			if (ZipOpen(path) != 0)
++				log_cb(RETRO_LOG_ERROR, "[FBA] Failed to find archive: %s, let's continue with other archives...\n", path);
++			else
++				g_find_list_path.push_back(path);
++		}
+ 		else
+ 			g_find_list_path.push_back(path);
+ 

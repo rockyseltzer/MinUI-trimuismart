@@ -1,0 +1,6 @@
+#!/bin/sh
+# MinUI itself (busybox init respawns this). MinUI.pak's launch.sh runs until
+# power-off. If the card has no MinUI, wait instead of respawning in a loop.
+LAUNCH=/mnt/SDCARD/.system/trimuismart/paks/MinUI.pak/launch.sh
+[ -f "$LAUNCH" ] && exec "$LAUNCH"
+sleep 3600
